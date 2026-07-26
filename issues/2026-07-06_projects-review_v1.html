@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Сверка по проектам — 06.07.2026</title>
+<style>
+  :root{--bg:#0e1013;--card:#171a20;--card2:#1d212a;--line:#2a2f3a;--text:#e9e9e2;--muted:#9aa2ad;--accent:#ff8b2d;--accent2:#ffb26b;--good:#6fd08c;--warn:#ffcf5c;--bad:#ff6b6b}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--text);font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}
+  .wrap{max-width:900px;margin:0 auto;padding:32px 20px 80px}
+  h1{font-size:28px;margin:6px 0}
+  h2{font-size:21px;color:var(--accent2);margin:26px 0 12px;border-bottom:1px solid var(--line);padding-bottom:6px}
+  .meta{color:var(--muted);font-size:14px;margin-bottom:18px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px 22px;margin:16px 0}
+  table{width:100%;border-collapse:collapse;margin:10px 0;font-size:14px}
+  th,td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
+  th{background:var(--card2);color:var(--accent2)}
+  tr:nth-child(even) td{background:rgba(255,255,255,.02)}
+  .dot{display:inline-block;width:9px;height:9px;border-radius:99px;margin-right:6px}
+  .g{background:var(--good)}.y{background:var(--warn)}.r{background:var(--bad)}
+  .pill{display:inline-block;border-radius:99px;padding:2px 10px;font-size:12px;font-weight:600}
+  .pill.g{background:rgba(111,208,140,.15);color:var(--good)}
+  .pill.y{background:rgba(255,207,92,.15);color:var(--warn)}
+  .pill.r{background:rgba(255,107,107,.15);color:var(--bad)}
+  ul{padding-left:20px}li{margin-bottom:7px}
+  b.hot{color:var(--good)}b.cold{color:var(--bad)}
+  .big{font-size:19px;font-weight:700;color:var(--accent)}
+  .quote{border-left:3px solid var(--accent);padding:8px 16px;background:var(--card2);border-radius:0 10px 10px 0}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="meta">Сверка портфеля · 06.07.2026 · замер по датам изменения файлов</div>
+  <h1>Общая сверка по проектам</h1>
+  <p class="meta">Просканировано ядро из 16 бизнес/рабочих папок в ~/Documents (даты — самый свежий файл внутри). Полный список всех проектов записан в память отдельно.</p>
+
+  <div class="card">
+    <h2>Светофор активности</h2>
+    <table>
+      <tr><th>Проект</th><th>Что это</th><th>Посл. изменение</th><th>Файлов</th><th>Статус</th></tr>
+      <tr><td><b>BESTSPAIN</b></td><td>«Spanish Real Estate Investment Desk» — OSINT по недвижимости Испании, партнёрство 50/50</td><td>05.07 (вчера)</td><td>3148</td><td><span class="pill g">горячий</span></td></tr>
+      <tr><td><b>DSCFF</b></td><td>Инфраструктура сайтов/деплой (*.dscff.es)</td><td>03.07 (3 дня)</td><td>35</td><td><span class="pill g">активен</span></td></tr>
+      <tr><td><b>MARIACHICC</b></td><td>QA/скриншоты сайта Mariachi Art</td><td>03.07 (3 дня)</td><td>2593</td><td><span class="pill g">активен</span></td></tr>
+      <tr><td><b>MYKIDATELIER</b></td><td>Research + дизайн для запуска продукта (детское ателье)</td><td>02.07 (4 дня)</td><td>521</td><td><span class="pill g">активен</span></td></tr>
+      <tr><td><b>HUMAGOTCHI</b></td><td>Next.js веб-продукт (Docker, Prisma, Playwright)</td><td>02.07 (4 дня)</td><td>2542</td><td><span class="pill g">активен</span></td></tr>
+      <tr><td><b>MARIACHI.com</b></td><td>Разработка сайта mariachiart.com</td><td>01.07 (5 дней)</td><td>1050</td><td><span class="pill g">активен</span></td></tr>
+      <tr><td><b>grind-dose-app</b></td><td>Vite-приложение для Dose Coffee</td><td>01.07 (5 дней)</td><td>602</td><td><span class="pill g">активен</span></td></tr>
+      <tr><td><b>ME NEWS DIGEST</b></td><td>Отчёты по Ближнему Востоку</td><td>26.04 (~10 нед)</td><td>60</td><td><span class="pill r">заморожен</span></td></tr>
+      <tr><td><b>DOSECF</b></td><td>Лидоген Dose: коворкинги BCN/Валенсия, «ВСЕ ЛИДЫ FINAL»</td><td>15.04 (~12 нед)</td><td>38</td><td><span class="pill r">заморожен</span></td></tr>
+      <tr><td><b>DOSE DOCS</b></td><td>Юр./операционные документы Dose (Испания)</td><td>15.04 (~12 нед)</td><td>92</td><td><span class="pill r">заморожен</span></td></tr>
+      <tr><td><b>LIVE UAE</b> (meclive)</td><td>meclive.com — мониторинг Бл.Востока, MECLIVE_V0_Brief</td><td>15.04 (~12 нед)</td><td>3635</td><td><span class="pill r">заморожен</span></td></tr>
+      <tr><td><b>AUKCIONI AGREGATOR</b></td><td>Агрегатор аукционов Испании (Subastas), есть MVP</td><td>15.04 (~12 нед)</td><td>28</td><td><span class="pill r">заморожен</span></td></tr>
+      <tr><td><b>MARIACHI</b> (старая)</td><td>Прежняя папка Mariachi (до миграции в CC)</td><td>16.04 (~12 нед)</td><td>65</td><td><span class="pill y">архив</span></td></tr>
+      <tr><td><b>VERONIKA</b></td><td>Медотчёты FQ-токсичность (mega-report готов)</td><td>24.03 (~15 нед)</td><td>6</td><td><span class="pill y">этап закрыт</span></td></tr>
+      <tr><td><b>FLOXIE HOPE</b></td><td>Материалы по восстановлению (FQ)</td><td>23.03 (~15 нед)</td><td>5</td><td><span class="pill y">этап закрыт</span></td></tr>
+    </table>
+    <p class="meta">MYKIDATELIER-research (01.07, 19 файлов) — активная research-ветка MyKidAtelier.</p>
+  </div>
+
+  <div class="card">
+    <h2>Главный вывод (без смягчения)</h2>
+    <p class="big">Ты распыляешься. Денежные линии заморожены, энергия ушла в новые проекты.</p>
+    <ul>
+      <li><b class="cold">meclive (LIVE UAE) и ME NEWS DIGEST</b> — не тронуты с апреля и марта. Это тот самый «активный бизнес» из твоих же установок программы. По факту он стоит ~3 месяца.</li>
+      <li><b class="cold">Лидоген Dose Coffee (DOSECF)</b> — файл «ВСЕ ЛИДЫ FINAL» и списки коворкингов замерли 15.04. Готовые лиды лежат мёртвым грузом 12 недель. При этом ты делаешь новое <b>приложение</b> grind-dose-app — то есть строишь продукт, но не продаёшь то, что уже есть.</li>
+      <li><b class="hot">Реально кипит:</b> BestSpain (недвижимость, вчера), Humagotchi, MyKidAtelier, сайт Mariachi. Три из четырёх — новые проекты, начатые недавно.</li>
+      <li>Паттерн «CC»-папок (MARIACHICC, и т.д.) — миграция на Claude Code. Старые версии превратились в архив. Это нормально, но плодит дубли (у тебя MARIACHI, MARIACHICC, MARIACHI.com — три папки одного бизнеса).</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2>Стресс-тест: 3 вопроса, на которые у тебя нет ответа</h2>
+    <ul>
+      <li><b>Сколько проектов из этих 15 приносят деньги прямо сейчас?</b> По датам — похоже, ни один в фазе продаж. Всё в фазе стройки/ресёрча. Это дорого по времени и опасно: стройка без продаж = хобби, а не бизнес.</li>
+      <li><b>Почему meclive заморожен?</b> 3635 файлов, серьёзный бриф — и стоп на 12 недель. Ты бросил, потому что не пошло, или потому что отвлёкся на новое? Ответ определяет, воскрешать или закрыть.</li>
+      <li><b>BestSpain — это фокус или очередной старт?</b> Самый свежий и объёмный проект. Если это новый «главный» — что с предыдущими четырьмя «главными»?</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2>Что сделать на этой неделе (пока учишься Sales)</h2>
+    <ul>
+      <li>Возьми файл <b>«ВСЕ ЛИДЫ FINAL»</b> из DOSECF и напиши 5 первых сообщений/звонков. Продажи — навык недели 1. Идеальный полигон: живые лиды, которые ты уже собрал, но не отработал.</li>
+      <li>Прими решение по <b>meclive</b> одним словом: «жив» или «морг». Полумёртвый проект жрёт внимание фоном. Если жив — поставь дату возврата, если нет — в архив.</li>
+      <li>Одно правило против распыления: не открывать новый проект, пока хотя бы один старый не доведён до первой продажи.</li>
+    </ul>
+    <p class="quote">Проект без продаж — это не бизнес, это дорогое хобби. У тебя 15 хобби и ноль в фазе выручки. Неделя 1 (Sales) — ровно об этом.</p>
+  </div>
+
+  <div class="meta">Записал в память: полный портфель проектов, основные бизнесы, статусы активности. Смонтировано 16 папок ядра; остальное (муз. плагины, отдельные файлы) — вне сверки. Если скажешь — примонтирую и разберу оставшиеся проекты (полный список в памяти).</div>
+</div>
+</body>
+</html>

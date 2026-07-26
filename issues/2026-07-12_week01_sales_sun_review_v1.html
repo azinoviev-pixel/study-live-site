@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Неделя 1 · Sales · Вс · Повторение — 12.07.2026</title>
+<style>
+  :root{
+    --bg:#0e1116; --panel:#161b22; --panel2:#1c232d; --ink:#e6edf3; --dim:#9aa7b4;
+    --line:#2b3441; --acc:#6fd08c; --acc2:#4ea1ff; --warn:#ffb454; --bad:#ff6b6b;
+    --chip:#233042; --a:#7fd6ff;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);
+    font:16px/1.62 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;}
+  .wrap{max-width:820px;margin:0 auto;padding:26px 20px 80px;}
+  h1{font-size:25px;line-height:1.25;margin:0 0 6px;}
+  h2{font-size:20px;margin:34px 0 12px;padding-top:12px;border-top:1px solid var(--line);}
+  h3{font-size:17px;margin:22px 0 8px;color:#fff;}
+  p{margin:10px 0;}
+  a{color:var(--a);text-decoration:none;border-bottom:1px solid #33506b;}
+  a:hover{color:#bfe4ff;}
+  code,pre{font-family:"SF Mono",ui-monospace,Menlo,Consolas,monospace;}
+  .head{background:linear-gradient(135deg,#182233,#12171f);border:1px solid var(--line);
+    border-radius:14px;padding:18px 20px;}
+  .badges{display:flex;flex-wrap:wrap;gap:7px;margin:10px 0 6px;}
+  .b{font-size:12.5px;padding:3px 10px;border-radius:20px;background:var(--chip);color:#cfe0f0;border:1px solid var(--line);}
+  .b.acc{background:rgba(111,208,140,.16);color:#9be7b4;border-color:#2e5c3f;}
+  .b.blue{background:rgba(78,161,255,.14);color:#a9d2ff;border-color:#2b4c74;}
+  .bar{height:9px;border-radius:6px;background:#222c38;margin:12px 0 2px;overflow:hidden;}
+  .bar > i{display:block;height:100%;width:5.3%;background:linear-gradient(90deg,var(--acc),var(--acc2));}
+  .muted{color:var(--dim);font-size:13px;}
+  nav{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:12px 16px;margin:18px 0;}
+  nav b{font-size:13px;color:var(--dim);text-transform:uppercase;letter-spacing:.04em;}
+  nav ol{margin:8px 0 0;padding-left:20px;columns:2;column-gap:26px;}
+  nav li{margin:3px 0;}
+  nav a{border:none;}
+  .card{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:14px 0;}
+  .card.tl{border-left:3px solid var(--acc);}
+  .card.warnbox{border-left:3px solid var(--warn);background:#1e1a12;}
+  .card.badbox{border-left:3px solid var(--bad);background:#1e1315;}
+  ul.tl{margin:8px 0;padding-left:20px;}
+  ul.tl li{margin:7px 0;}
+  table{width:100%;border-collapse:collapse;margin:14px 0;font-size:14.5px;}
+  th,td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top;}
+  th{background:#1b2330;color:#cfe0f0;font-weight:600;}
+  tbody tr:nth-child(odd){background:#141a22;}
+  tbody tr:nth-child(even){background:#181f29;}
+  .tag{font-size:12px;padding:1px 8px;border-radius:10px;white-space:nowrap;}
+  .hot{background:rgba(111,208,140,.16);color:#9be7b4;}
+  .act{background:rgba(78,161,255,.14);color:#a9d2ff;}
+  .frz{background:rgba(255,180,84,.14);color:#ffca82;}
+  .arc{background:rgba(154,167,180,.14);color:#c2ccd6;}
+  pre{background:#0c1017;border:1px solid var(--line);border-radius:10px;padding:13px 14px;overflow-x:auto;
+    font-size:13px;line-height:1.5;color:#cfe3d6;white-space:pre-wrap;}
+  details{background:var(--panel2);border:1px solid var(--line);border-radius:9px;padding:10px 14px;margin:8px 0;}
+  summary{cursor:pointer;font-weight:600;color:#fff;}
+  details[open]{background:#1a2028;}
+  details p{margin:8px 0 2px;color:var(--dim);}
+  .q{counter-reset:none;}
+  .chk{list-style:none;padding-left:0;margin:10px 0;}
+  .chk li{margin:9px 0;display:flex;gap:10px;align-items:flex-start;}
+  .chk input{margin-top:5px;transform:scale(1.2);accent-color:var(--acc);}
+  .src{color:var(--dim);font-size:12.5px;}
+  .kk{color:var(--acc);font-weight:600;}
+  .kw{color:var(--warn);font-weight:600;}
+  .note{font-size:13px;color:var(--dim);font-style:italic;}
+  hr{border:none;border-top:1px solid var(--line);margin:22px 0;}
+  .mono{font-size:13px;color:#9fe0b6;}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<!-- 1. ШАПКА -->
+<div class="head">
+  <div class="badges">
+    <span class="b">12.07.2026 · Вс</span>
+    <span class="b acc">Неделя 1/19 · круг 1</span>
+    <span class="b acc">Sales · тир A</span>
+    <span class="b blue">Тип: Повторение недели</span>
+  </div>
+  <h1>Sales · Итоги недели 1: карта → фреймворки → AI-стек → отправка</h1>
+  <div class="bar"><i></i></div>
+  <div class="muted">День 7 из 133 · 5,3% программы пройдено · воскресенье — сборка недели в одну систему</div>
+</div>
+
+<!-- NAV -->
+<nav>
+  <b>На странице</b>
+  <ol>
+    <li><a href="#tldr">Дайджест недели</a></li>
+    <li><a href="#plan">План дня</a></li>
+    <li><a href="#konspekt">Конспект недели</a></li>
+    <li><a href="#probel">Что пропущено</a></li>
+    <li><a href="#voprosy">10 вопросов самопроверки</a></li>
+    <li><a href="#checklist">Чеклист умений</a></li>
+    <li><a href="#integ">Интеграционное задание</a></li>
+    <li><a href="#mat">Лучшие материалы недели</a></li>
+    <li><a href="#proj">Действия по проектам</a></li>
+    <li><a href="#mysl">Мысль дня</a></li>
+  </ol>
+</nav>
+
+<!-- 2. ДАЙДЖЕСТ -->
+<h2 id="tldr">Дайджест недели — суть за 90 секунд</h2>
+<div class="card tl">
+<ul class="tl">
+  <li><b>Одна идея, на которой держится вся неделя:</b> продажа — это <span class="kk">управляемый процесс</span>, а не вспышка харизмы. Сначала диагноз, потом продукт. Кто лучше спрашивает — тот и выигрывает.</li>
+  <li><b>Пн — карта:</b> 7 поднавыков (prospecting, discovery, презентация ценности, возражения, закрытие, пайплайн, пост-продажа). Платят за одно — <span class="kk">закрытую выручку, которую можно проследить до тебя</span>.</li>
+  <li><b>Вт — три фреймворка под три задачи:</b> SPIN ведёт разговор, MEDDPICC квалифицирует сделку, Gap Selling диагностирует проблему. Не конкуренты — слои одной системы.</li>
+  <li><b>Ср — AI-стек 2026:</b> 5 слоёв. AI забрал механику (ресёрч −34%, письма −36%, квоутинг −75% — Salesforce), но не забрал суждение: discovery, возражения, доверие, closing. Тир A не упал.</li>
+  <li><b>Пт — единственный день на выходе с отправкой:</b> реактивация мёртвых лидов Dose. Sell the reply, not the meeting. Деньги — в follow-up: шаги 2–6 дают <span class="kk">58,6%</span> ответов.</li>
+  <li><b class="kw">Провал недели:</b> в папке STUDY нет выпусков за <b>чт (Разбор мастеров)</b> и <b>сб (Монетизация)</b>. Неделя закрыта на 5 из 7. Это долг, а не «мелочь» — см. блок «Что пропущено».</li>
+  <li><b>Полигон всей недели — один и тот же:</b> файл «ВСЕ ЛИДЫ FINAL» (DOSECF), мёртвый груз с 15.04. За неделю теории он всё ещё лежит. Сегодня — интеграционное задание, которое сводит все 4 фреймворка на один живой лид.</li>
+</ul>
+</div>
+
+<!-- 3. ПЛАН ДНЯ -->
+<h2 id="plan">План дня по этапам (~75 мин)</h2>
+<table>
+<thead><tr><th>Этап</th><th>Время</th><th>Действие</th><th>Результат</th></tr></thead>
+<tbody>
+  <tr><td>1. Конспект</td><td>15 мин</td><td>Прочитать «Конспект недели» ниже, отметить, что реально осело в голове, а что — нет</td><td>Карта недели собрана в одну картину</td></tr>
+  <tr><td>2. Самопроверка</td><td>15 мин</td><td>Ответить на 10 вопросов <b>не подглядывая</b>, потом раскрыть ответы</td><td>Честный счёт: X из 10</td></tr>
+  <tr><td>3. Чеклист</td><td>5 мин</td><td>Отметить умения, которые реально закрыл на практике (не «прочитал»)</td><td>Список дыр на добор</td></tr>
+  <tr><td>4. Интеграция</td><td>30 мин</td><td>Прогнать 1 живой лид Dose через Gap → SPIN → MEDDPICC → письмо</td><td>1 отправленное касание + follow-up на 15.07</td></tr>
+  <tr><td>5. Проекты</td><td>10 мин</td><td>Глянуть статус-чек, ответить на триггер по замороженным + 1 вопрос по неопознанной папке</td><td>Решение по DOSECF: жив/морг</td></tr>
+</tbody>
+</table>
+<p class="note">Если есть только 30 минут — делай этап 4. Вся неделя ради него: теория без отправленного письма — это ноль на счёте.</p>
+
+<!-- 4. КОНСПЕКТ НЕДЕЛИ -->
+<h2 id="konspekt">Конспект недели: 4 выпуска в одной системе</h2>
+
+<div class="card">
+<h3>Пн · Карта навыка — из чего складываются деньги</h3>
+<p>Продажа — не «умение красиво говорить», а помощь человеку принять решение быстрее и с меньшим трением. Доступна интровертам и аналитикам: побеждает тот, кто умеет слушать и считать, а не говорун.</p>
+<p><b>7 поднавыков:</b> prospecting → discovery/квалификация → презентация ценности → работа с возражениями → переговоры и закрытие → пайплайн-менеджмент → пост-продажа.</p>
+<p><b>Уровни:</b> новичок (читает скрипт, продаёт фичи, боится тишины) → середняк SDR/AE (полный цикл на малых чеках, ведёт CRM) → Enterprise (5–10 стейкхолдеров, циклы 3–12 мес, продаёт результат CFO, растит чемпиона) → топ-1% (не продаёт — создаёт спрос).</p>
+<p><b>За что платят — вилки RepVue (US tech, медианы):</b> SDR OTE $85K → AE OTE $200K → Enterprise AE OTE $275K, верх Enterprise $500–665K. <span class="kw">Неоднозначно:</span> при перепроверке 12.07 публичная страница RepVue по AE показывает median OTE ~$180K (данные обновлены 07.2024) — цифра плавает от выборки и даты. Порядок величин устойчив; конкретные $180K vs $200K — не догма. В Испании/ЕС вилки заметно ниже US.</p>
+<p><b>Почему Sales — навык №1 программы:</b> лидген, копирайтинг, трафик — подготовка к моменту продажи. Не умеешь закрывать — остальное монетизируется в разы хуже. Для тебя это не карьера, а выживание проектов: продавец №1 везде — ты.</p>
+<p class="src">Тир A обоснован: навык прямо конвертируется в выручку, не требует диплома, и AI обесценил рутину <i>внутри</i> него, а не сам навык. Спорить не с чем — A честный.</p>
+</div>
+
+<div class="card">
+<h3>Вт · Три фреймворка, которые делают продажу управляемой</h3>
+<p><b>SPIN (Рэкхэм)</b> — управление разговором. <span class="mono">Situation → Problem → Implication → Need-payoff.</span> Вопросами доводишь клиента до того, что он <i>сам</i> формулирует потребность. Где ломаются новички: проскакивают <b>Implication</b> и питчат после первой же боли — именно вопросы о последствиях создают срочность. Правило: пока клиент сам не проговорил, во что ему обходится проблема — продукт не упоминается.</p>
+<p><b>MEDDPICC (PTC, 1996, Дик Данкел)</b> — квалификация «стоит ли сделка твоего времени». 8 пунктов: <span class="mono">Metrics, Economic buyer, Decision criteria, Decision process, Paper process, Implicate the pain, Champion, Competition.</span> Это линза, а не анкета для CRM в пятницу. Пустой <b>Economic buyer</b> или <b>Champion</b> у сделки, которая «вот-вот закроется» — классический самообман. Для meclive первый же пункт E рушит иллюзию: пока не знаешь, кто держит бюджет — у тебя не пайплайн, а идея продукта.</p>
+<p><b>Gap Selling (Кинан, 2018)</b> — диагностика. Покупают не потребность, а <b>перемещение из current state в future state</b>. Шире осознанный разрыв → сильнее мотивация платить. Кинан велит тратить на discovery ~четверть цикла. 4 типа вопросов: probing, process, provoking, validating.</p>
+<p><b>Общий знаменатель:</b> сначала диагноз, потом продукт. Данные Gong: у топ-перформеров talk-to-listen <span class="kk">46:54</span> (слушают больше, чем говорят), у средних — 68:32. Оптимум 11–14 целевых вопросов, фокус на 3–4 проблемах.</p>
+</div>
+
+<div class="card">
+<h3>Ср · AI-стек продаж 2026 — что автоматизируется, а что нет</h3>
+<p><b>5 слоёв:</b> данные/обогащение → таргет/скоринг → outreach/секвенции → conversation intelligence → CRM + агенты/форкаст. AI зашёл в каждый, но не одинаково глубоко.</p>
+<p><b>AI забрал механику:</b> ресёрч −34%, черновики писем −36%, квоутинг −75% (Salesforce, на себе). <b>AI не забрал суждение:</b> discovery, возражения, доверие, closing, дисциплину deliverability — здесь маржа человека растёт.</p>
+<p><b>Развенчанный миф:</b> «автономный AI-SDR заменит человека» в 2026 не подтвердился. Иллюстрация из обзора: фаундер купил 3 AI-SDR, разослал ~20 000 писем за 6 недель → 2 ответа. Рынок откатился к <b>гибриду</b>: AI делает рутинные дозвоны/ресёрч, человек — разговор. Бенчмарк холода: 3–8% reply и 1–3% встреч — <i>только</i> на верифицированных данных и прогретых доменах.</p>
+<p><b>Вывод под соло-фаундера:</b> правильный стек стоит $0–200/мес, а не $1 000–3 000 за «автономного SDR». Не покупай ракету, чтобы доехать до соседней улицы.</p>
+</div>
+
+<div class="card">
+<h3>Пт · Практикум: реанимация мёртвых лидов</h3>
+<p>Единственный день недели, где на выходе — <b>отправленные сообщения</b>, а не конспект. Полигон выбран данными: «ВСЕ ЛИДЫ FINAL» (DOSECF) лежит с 15.04 (~12 недель). Это не «холодные» лиды — это собранные и брошенные; реактивировать дешевле, чем добывать заново.</p>
+<p><b>Анатомия касания:</b> Sell the reply, not the meeting. 50–75 слов, один вопрос, ноль «давай созвон на 30 минут». Первое письмо — не для встречи, а для ответа.</p>
+<p><b>Деньги в follow-up (Belkins, 7,5 млн писем):</b> первое касание — 41,4% ответов, но шаги 2–6 вместе — <span class="kk">58,6%</span>. Шаг 3 приносит встреч больше, чем шаги 1+2 вместе. Одно письмо = выброшенная половина.</p>
+<p><b>Мультиканал бьёт повтор:</b> email заглох → LinkedIn (7%+, Messenger 12,2%) → звонок (коннект 18,6%, даёт треть встреч). Для коворкингов в Барселоне ты физически можешь зайти ногами.</p>
+<p><b>Твой сегмент отзывчив:</b> F&B — топ-индустрия по отклику (3,47%), малые компании 0–10 чел (0,72%), owners/founders (0,57%) — Belkins.</p>
+</div>
+
+<!-- ЧТО ПРОПУЩЕНО -->
+<h2 id="probel">Что пропущено за неделю — без смягчения</h2>
+<div class="card badbox">
+<p>В папке STUDY за неделю Sales <b>пять выпусков из семи</b>. Отсутствуют:</p>
+<ul class="tl">
+  <li><b>Чт 09.07 — «Разбор мастеров».</b> Не создан. Ты не увидел ни одного реального кейса с проверяемыми цифрами: как топы строят пайплайн, какие конверсии, какие реальные follow-up-каденции. Это тот день, который превращает теорию в «а как у живых людей».</li>
+  <li><b>Сб 11.07 — «Монетизация».</b> Не создан. Ты не получил карту, <i>как навык Sales превращается в деньги лично для тебя</i>: founder-led vs найм сейлза, сколько стоит SDR в Испании, когда нанимать, как продавать как фрилансер/агентство. Для человека, который «крутится 2 года без доведения до денег» — это был ключевой день.</li>
+</ul>
+<p class="note">Вывод: неделя дала <b>инструменты</b> (пн–ср) и <b>один акт отправки</b> (пт), но не дала <b>образцов мастерства</b> и <b>модели денег</b>. Это не фон — это две трети «зачем». Реши сейчас: догоняем чт+сб отдельными выпусками на след. неделе или списываем. Моя рекомендация — догнать «Монетизацию» обязательно, «Разбор мастеров» — желательно.</p>
+</div>
+
+<!-- 5. 10 ВОПРОСОВ -->
+<h2 id="voprosy">10 вопросов самопроверки</h2>
+<p class="muted">Ответь сам, вслух или письменно, <b>потом</b> раскрывай. Счёт ниже 7/10 — перечитай соответствующий выпуск, не иди дальше.</p>
+
+<div class="q">
+<details><summary>1. Что продавец продаёт «на самом деле» и почему харизма — опция?</summary>
+<p>Управляемый процесс переноса уверенности: помогаешь клиенту принять решение быстрее и с меньшим трением. Побеждает диагностика и дисциплина процесса, а не красноречие — поэтому навык доступен интровертам и аналитикам.</p></details>
+
+<details><summary>2. Назови 7 поднавыков Sales.</summary>
+<p>Prospecting → discovery/квалификация → презентация ценности → работа с возражениями → переговоры и закрытие → пайплайн-менеджмент → пост-продажа.</p></details>
+
+<details><summary>3. Вилки дохода по RepVue (US tech, медианы OTE) для SDR / AE / Enterprise AE?</summary>
+<p>Из выпуска пн: SDR ~$85K, AE ~$200K, Enterprise AE ~$275K (верх до $500–665K). <b>Оговорка:</b> публичная страница RepVue по AE на 12.07 показывает median OTE ~$180K (данные 07.2024) — цифра плавает. Важен порядок: SDR &lt; AE &lt; Enterprise, структура ~50/50 база+комиссия. В ЕС/Испании ниже.</p></details>
+
+<details><summary>4. SPIN — расшифровка и где ломаются новички?</summary>
+<p>Situation → Problem → Implication → Need-payoff. Новички проскакивают <b>Implication</b> (вопросы о последствиях/цене бездействия) и питчат сразу после первой боли — из-за этого клиент говорит «интересно, подумаю» и исчезает.</p></details>
+
+<details><summary>5. MEDDPICC — 8 букв. Что означает пустой Economic buyer или Champion?</summary>
+<p>Metrics, Economic buyer, Decision criteria, Decision process, Paper process, Implicate the pain, Champion, Competition. Пустой Economic buyer или Champion = сделки нет, есть интерес. Это линза после каждого касания, а не анкета для CRM.</p></details>
+
+<details><summary>6. Gap Selling — что ты продаёшь и сколько времени Кинан велит тратить на discovery?</summary>
+<p>Продаёшь <b>разрыв</b> между current state и future state, а не «потребность». Шире осознанный разрыв → сильнее мотивация платить. Кинан: ~четверть цикла продажи — на discovery.</p></details>
+
+<details><summary>7. Какой talk-to-listen у топ-перформеров по данным Gong?</summary>
+<p>46:54 — топы слушают больше, чем говорят (54% времени слушают). У средних — 68:32. Плюс: probing-вопросы задаются <i>по всему</i> звонку, а не только в начале.</p></details>
+
+<details><summary>8. Назови 5 слоёв AI-стека продаж 2026.</summary>
+<p>1) Данные/обогащение → 2) таргет/скоринг → 3) outreach/секвенции → 4) conversation intelligence → 5) CRM + агенты/форкаст.</p></details>
+
+<details><summary>9. Что AI в продажах НЕ забрал (и где растёт маржа человека)?</summary>
+<p>Discovery, работу с возражениями, построение доверия, closing, дисциплину deliverability. Автономный AI-SDR в 2026 не заменил человека — рынок в гибриде.</p></details>
+
+<details><summary>10. Follow-up по Belkins: доля ответов от шагов 2–6 и какой шаг лучший по встречам?</summary>
+<p>Шаги 2–6 вместе — 58,6% всех ответов (первое письмо — 41,4%). Шаг 3 приносит встреч больше, чем шаги 1+2 вместе; 53%+ встреч приходят с шага 3 и позже. Sweet spot — 3–5 шагов, дальше switch на LinkedIn/звонок.</p></details>
+</div>
+
+<!-- 6. ЧЕКЛИСТ УМЕНИЙ -->
+<h2 id="checklist">Чеклист: что я должен уметь после недели Sales</h2>
+<p class="muted">Отмечай только то, что <b>сделал руками</b>, а не «прочитал». Пустые галочки = план на добор.</p>
+<ul class="chk">
+  <li><input type="checkbox"><span>Могу по памяти назвать 7 поднавыков и честно оценить себя по каждому (1–5).</span></li>
+  <li><input type="checkbox"><span>Построил SPIN-дерево (8 вопросов S/P/I/N) под конкретное заведение Dose.</span></li>
+  <li><input type="checkbox"><span>Заполнил MEDDPICC-строку по реальной сделке (Dose/meclive/BestSpain) и увидел дыры.</span></li>
+  <li><input type="checkbox"><span>Различаю current state и future state и умею замерить «ширину разрыва».</span></li>
+  <li><input type="checkbox"><span>Знаю свой AI-стек по 5 слоям: что есть / чего нет / за что зря плачу.</span></li>
+  <li><input type="checkbox"><span>Понимаю реальные бенчмарки холода (3–8% reply только на прогретых доменах) и не верю в «магию AI».</span></li>
+  <li><input type="checkbox"><span>Написал реактивационное письмо 50–75 слов с одним вопросом, без «созвон на 30 минут».</span></li>
+  <li><input type="checkbox"><span>Отправил ≥5 касаний по замороженным лидам Dose и запланировал follow-up (шаг 3 — обязателен).</span></li>
+  <li><input type="checkbox"><span>Могу объяснить, где именно человек незаменим и почему тир навыка A держится при AI.</span></li>
+</ul>
+
+<!-- 7. ИНТЕГРАЦИОННОЕ ЗАДАНИЕ -->
+<h2 id="integ">Интеграционное задание недели (30 мин)</h2>
+<div class="card tl">
+<p>Возьми <b>один</b> замороженный лид из «ВСЕ ЛИДЫ FINAL» и прогони через всю неделю на одном листе. Это тест: собралась ли теория в навык.</p>
+<ol>
+  <li><b>Gap (2 мин):</b> в двух строках — current state лида (какой кофе сейчас, что не так) и future state (specialty без роста цены за чашку). Где разрыв?</li>
+  <li><b>SPIN (5 мин):</b> выпиши по одному вопросу S / P / I / N под этого лида. Проверь: есть ли настоящий Implication-вопрос про цену бездействия?</li>
+  <li><b>MEDDPICC (5 мин):</b> заполни, что <i>знаешь</i> и чего <i>не знаешь</i>. Кто Economic buyer — owner, менеджер, бариста-старший? Пустые поля = что спросить на звонке.</li>
+  <li><b>Письмо (13 мин):</b> 50–75 слов, крючок (1 факт о них с сайта/Instagram) → ценность → один микро-вопрос. Отправь <b>сегодня</b>.</li>
+  <li><b>Follow-up (5 мин):</b> занеси в трекер, поставь шаг 2 на 15.07 и шаг 3 (другой угол!) на 18.07. Помни: шаг 3 приносит больше встреч, чем 1+2.</li>
+</ol>
+<p><b>Критерий «сделано»:</b> одно отправленное письмо + строка в трекере с датами follow-up. Не «черновик», не «подумаю» — отправлено.</p>
+</div>
+
+<!-- 8. МАТЕРИАЛЫ -->
+<h2 id="mat">Лучшие материалы недели (6, перепроверены 12.07)</h2>
+<p class="muted">Собраны из выпусков пн–пт, каждая ссылка открыта и проверена сегодня. По одной на каждую тему недели.</p>
+
+<div class="card">
+<p>1. <a href="https://www.ycombinator.com/blog/how-to-sell-by-tyler-bosmeny">YC — «How to Sell» (Tyler Bosmeny, Clever)</a> · видео+текст, ~30 мин<br>
+<span class="src">Фундамент founder-led sales: почему на старте продаёт основатель и как думать о первых сделках. База под всю неделю.</span></p>
+
+<p>2. <a href="https://www.highspot.com/blog/spin-selling/">Highspot — SPIN Selling explained</a> · статья, обновл. 10.04.2026, ~15 мин<br>
+<span class="src">Разбор SPIN + готовые банки вопросов по каждой стадии (Situation/Problem/Implication/Need-payoff). Рэкхэм: сильная стратегия вопросов поднимает close rate до +20%.</span></p>
+
+<p>3. <a href="https://www.gong.io/blog/gap-selling">Gong — Complete Guide to Gap Selling</a> · статья, обновл. 04.03.2026, ~18 мин<br>
+<span class="src">Current/future state, 4 типа вопросов (probing/process/provoking/validating), Problem Identification Chart. Подтверждает talk-to-listen 46:54 у топов.</span></p>
+
+<p>4. <a href="https://meddicc.com/meddpicc-sales-methodology-and-process">MEDDICC — What is MEDDPICC</a> · справочник, ~12 мин<br>
+<span class="src">Все 8 букв с разбором. История: PTC 1996, Дик Данкел. Свежее: в апреле 2026 суд США признал MEDDPICC родовым термином — методология «общая».</span></p>
+
+<p>5. <a href="https://www.signalfire.com/blog/expert-picks-ai-sdr-tools">SignalFire — «We put AI SDR tools to the test»</a> · практический обзор, 06.10.2025, ~12 мин<br>
+<span class="src">Где AI-SDR реально работает (after-hours, speed-to-lead &lt;5 мин, скоринг +25–30% к конверсии) и где ломается (холодный аутбаунд, глубокий discovery). Порог окупаемости: &gt;200 inbound demo/мес.</span></p>
+
+<p>6. <a href="https://belkins.io/blog/sales-follow-up-statistics">Belkins — Sales Follow-Up Statistics 2026</a> · отчёт с данными, обновл. 26.06.2026, ~10 мин<br>
+<span class="src">7,5 млн писем + 15 млн LinkedIn + 46K звонков. Шаги 2–6 = 58,6% ответов; шаг 3 — лучший по встречам; cold call 18,6% коннект и 33,6% встреч. Готовая каденция внизу статьи.</span></p>
+</div>
+
+<!-- 9. ДЕЙСТВИЯ ПО ПРОЕКТАМ -->
+<h2 id="proj">Действия по проектам</h2>
+<div class="card warnbox">
+<p class="note">⚠️ Ограничение данных: проектные папки в этой сессии <b>не примонтированы</b> (доступна только STUDY). Статусы ниже — по сверке от 06.07 (projects-review_v1) и памяти, без свежего скана файлов. Даты изменений могли сдвинуться. Это ограничение, не факт.</p>
+</div>
+
+<h3>Статус-чек по активным проектам + действие под навык недели (Sales)</h3>
+<table>
+<thead><tr><th>Проект</th><th>Статус (по 06.07)</th><th>Действие на сегодня (через призму Sales)</th></tr></thead>
+<tbody>
+  <tr><td><b>DOSECF</b> (лиды Dose)</td><td><span class="tag frz">заморожен 15.04</span></td><td>Взять 1 лид для интеграционного задания выше. Это денежный груз №1 — MEDDPICC-строка + письмо сегодня.</td></tr>
+  <tr><td><b>BestSpain</b></td><td><span class="tag hot">горячий 05.07</span></td><td>Применить MEDDPICC к партнёру 50/50: его Decision criteria и его «Competition» (другие способы вложить время/деньги). Партнёрство — тоже сделка.</td></tr>
+  <tr><td><b>meclive</b> (LIVE UAE)</td><td><span class="tag frz">заморожен 15.04</span></td><td>Ответить на 1 вопрос MEDDPICC-E: кто economic buyer подписки — аналитик, редакция, risk-отдел? Без ответа пайплайна нет.</td></tr>
+  <tr><td><b>Mariachi.com / MARIACHICC</b></td><td><span class="tag act">активен 01–03.07</span></td><td>High-ticket ковры = Gap Selling: сформулировать future state клиента («ковёр точно под размер и палитру») как оффер на сайте.</td></tr>
+  <tr><td><b>grind-dose-app</b></td><td><span class="tag act">активен 01.07</span></td><td>Стоп-вопрос: ты строишь новый продукт, пока готовые лиды Dose лежат мёртвыми. Что первично на этой неделе — код или выручка?</td></tr>
+  <tr><td><b>MyKidAtelier</b></td><td><span class="tag act">активен 02.07</span></td><td>Кто твой Economic buyer — родитель или ребёнок влияет, платит родитель? Один discovery-вопрос к launch-плану.</td></tr>
+  <tr><td><b>Humagotchi</b></td><td><span class="tag act">активен 02.07</span></td><td>Sales-угол: сформулировать в одну строку, какую боль закрывает продукт (Problem, не фича). Пока нет — нет питча.</td></tr>
+</tbody>
+</table>
+
+<h3>Фокус дня (ротация, день 7)</h3>
+<div class="card">
+<p><b>DOSECF (лиды Dose) — денежный замороженный актив №1.</b> Вся неделя Sales вращалась вокруг него; логично закрыть неделю действием именно здесь.</p>
+<ol>
+  <li>Открыть «ВСЕ ЛИДЫ FINAL», выбрать 1 лид с контактом (для интеграционного задания) — и ещё 4 отложить на серию.</li>
+  <li>Прогнать выбранный лид через Gap→SPIN→MEDDPICC (см. задание выше).</li>
+  <li>Отправить 1 реактивационное письмо сегодня.</li>
+  <li>Поставить follow-up: шаг 2 → 15.07, шаг 3 (другой угол) → 18.07.</li>
+  <li>Решить судьбу оставшихся ~лидов: расписать серию на неделю или честно списать файл.</li>
+</ol>
+</div>
+
+<h3>Замороженные — триггер «жив / морг»</h3>
+<div class="card badbox">
+<p><b>DOSECF / «ВСЕ ЛИДЫ FINAL» — 12 недель без движения.</b> Прямой вопрос: этот актив <b>жив</b> (работаем на этой неделе) или <b>морг</b> (списываем и не притворяемся)? Первый шаг, если жив — 5 отправленных касаний до конца недели. Третьего варианта «полежит ещё» — нет.</p>
+<p class="note">Также в морге с 15.04: meclive (LIVE UAE), DOSE DOCS, AUKCIONI AGREGATOR; с 26.04 — ME NEWS DIGEST. По твоим же установкам meclive — «активный бизнес», а по факту стоит ~3 месяца.</p>
+</div>
+
+<h3>Вопрос по неопознанной папке</h3>
+<div class="card">
+<p>Сегодня уточняю одну: <b>«GORITURI»</b> — что это за проект, жив ли, и относится ли к деньгам или к архиву? (Ответишь — допишу в реестр, спрошу следующую завтра.)</p>
+</div>
+
+<!-- МЫСЛЬ ДНЯ -->
+<h2 id="mysl">Мысль дня</h2>
+<div class="card tl">
+<p style="font-size:17px;margin:4px 0;"><b>Неделя дала карту навыка — но карта не кормит.</b> Деньги начинаются там, где ты доводишь до <i>отправленного</i> письма и до <i>шага 3</i> follow-up, а не до конспекта. Ты закрыл 5 дней из 7 и 0 отправок сверх пятницы — сегодня разорви эту симметрию: одно письмо по мёртвому лиду важнее, чем ещё один идеально понятый фреймворк.</p>
+</div>
+
+<hr>
+<p class="src">Выпуск за 12.07.2026 · Неделя 1/19 (круг 1) · Sales · Повторение · День 7/133. Цифры перепроверены по источникам 12.07; где данные плавают — помечено «неоднозначно». Статусы проектов — по сверке 06.07 (папки не примонтированы). Пропущены выпуски чт (Разбор мастеров) и сб (Монетизация) — рекомендуется догнать «Монетизацию».</p>
+
+</div>
+</body>
+</html>

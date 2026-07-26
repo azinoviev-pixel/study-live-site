@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>День 11 · Lead Generation · Разбор мастеров · 16.07.2026</title>
+<style>
+  :root{
+    --bg:#0e1116; --card:#161b22; --card2:#1c2230; --line:#2a3140;
+    --txt:#e6edf3; --muted:#9aa7b6; --accent:#4bd6a0; --accent2:#f2b45c;
+    --red:#ff6b6b; --blue:#6ca8ff; --purple:#b98cff;
+  }
+  *{box-sizing:border-box}
+  body{background:var(--bg);color:var(--txt);font-family:-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;
+    line-height:1.62;margin:0;padding:0;font-size:16.5px;-webkit-font-smoothing:antialiased}
+  .wrap{max-width:820px;margin:0 auto;padding:26px 20px 90px}
+  h1{font-size:25px;line-height:1.25;margin:0 0 6px}
+  h2{font-size:21px;margin:38px 0 12px;padding-top:10px;border-top:1px solid var(--line)}
+  h3{font-size:17.5px;margin:24px 0 8px;color:var(--accent)}
+  h4{font-size:15.5px;margin:16px 0 6px;color:var(--accent2)}
+  a{color:var(--blue);text-decoration:none}
+  a:hover{text-decoration:underline}
+  p{margin:10px 0}
+  .head{background:linear-gradient(135deg,#17233a,#141a24);border:1px solid var(--line);border-radius:14px;padding:18px 20px}
+  .chips{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 6px}
+  .chip{background:var(--card2);border:1px solid var(--line);border-radius:999px;padding:4px 12px;font-size:13px;color:var(--muted)}
+  .chip.km{color:#0e1116;background:var(--accent);border-color:var(--accent);font-weight:700}
+  .chip.tier{color:#0e1116;background:var(--accent2);border-color:var(--accent2);font-weight:700}
+  .bar{height:9px;background:#0a0d12;border:1px solid var(--line);border-radius:999px;overflow:hidden;margin-top:12px}
+  .bar>i{display:block;height:100%;width:8.3%;background:linear-gradient(90deg,var(--accent),var(--accent2))}
+  .barlab{font-size:12px;color:var(--muted);margin-top:6px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:15px 17px;margin:14px 0}
+  .card.warn{border-color:#5a4a2a;background:#1e1a12}
+  .card.dead{border-color:#5a2a2a;background:#1e1414}
+  .card.ai{border-color:#274b3c;background:#12211b}
+  .toc{columns:2;column-gap:20px;font-size:14.5px;margin:8px 0}
+  .toc a{display:block;padding:3px 0;color:var(--muted)}
+  .toc a:hover{color:var(--txt)}
+  ul,ol{margin:8px 0 8px 2px;padding-left:22px}
+  li{margin:5px 0}
+  table{width:100%;border-collapse:collapse;margin:14px 0;font-size:14px}
+  th,td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
+  th{background:var(--card2);color:var(--txt);font-weight:600}
+  tr:nth-child(even) td{background:#12161d}
+  pre{background:#0a0d12;border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:8px;
+    padding:13px 14px;overflow-x:auto;font-size:13px;color:#d7e2ee;white-space:pre-wrap;font-family:SFMono-Regular,Consolas,monospace}
+  code{background:#0a0d12;border:1px solid var(--line);border-radius:5px;padding:1px 6px;font-size:13.5px;color:var(--accent2)}
+  .tag{display:inline-block;font-size:11.5px;padding:1px 8px;border-radius:6px;margin-right:6px;font-weight:700}
+  .t-ok{background:#123524;color:#5fe0a5}
+  .t-fz{background:#3a2f12;color:#f2c46b}
+  .t-dead{background:#3a1616;color:#ff8f8f}
+  .num{color:var(--accent);font-weight:700}
+  .src{font-size:12px;color:var(--muted)}
+  .q{border-left:3px solid var(--purple);padding:4px 0 4px 14px;color:#d7c9ff;margin:12px 0;font-style:italic}
+  .think{background:#12211b;border:1px dashed #2f6b52;border-radius:10px;padding:14px 16px;margin:16px 0}
+  .mat{margin:12px 0;padding:12px 14px;background:var(--card);border:1px solid var(--line);border-radius:10px}
+  .mat b{color:var(--txt)}
+  .chk{list-style:none;padding-left:2px}
+  .chk li{margin:8px 0}
+  .chk input{margin-right:9px;transform:scale(1.25)}
+  .foot{color:var(--muted);font-size:13px;text-align:center;margin-top:40px;border-top:1px solid var(--line);padding-top:16px}
+  details{background:var(--card2);border:1px solid var(--line);border-radius:8px;padding:10px 14px;margin:8px 0}
+  summary{cursor:pointer;color:var(--accent2);font-weight:600}
+  .mini{font-size:13px;color:var(--muted)}
+  .big{font-size:19px;font-weight:700;color:var(--accent2)}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <!-- ============ ШАПКА ============ -->
+  <div class="head">
+    <div class="chips">
+      <span class="chip km">Неделя 2/19 · круг 1</span>
+      <span class="chip">Lead Generation</span>
+      <span class="chip tier">тир A</span>
+      <span class="chip">Четверг</span>
+      <span class="chip">Разбор мастеров</span>
+    </div>
+    <h1>Как делают лидоген лучшие: 4 мастера, реальные цифры, один общий механизм</h1>
+    <p class="mini">16 июля 2026 · твой ruthless-наставник по High-Income Skills × AI</p>
+    <div class="bar"><i></i></div>
+    <div class="barlab">Прогресс программы: день 11 из 133 (8,3%)</div>
+  </div>
+
+  <!-- ============ TL;DR ============ -->
+  <h2 id="tldr">TL;DR — 7 пунктов</h2>
+  <div class="card">
+    <ol>
+      <li><b>Ни один мастер не нашёл «секретный канал».</b> Все четверо довели до конца одну скучную систему: ICP → оффер/лид-магнит → объём → фоллоу-ап → <u>встречи</u>. Разница только в рычаге.</li>
+      <li><b>Aaron Ross (Predictable Revenue)</b> изобрёл роль SDR и разделил отдел продаж. Его «Cold Calling 2.0» принёс Salesforce <span class="num">+$100 млн</span> регулярной выручки. Урок: лидоген — отдельная функция, не «между делом».</li>
+      <li><b>Alex Hormozi ($100M Leads)</b> свёл весь лидоген к «Core Four» (4 способа) + «Rule of 100». По его данным — 20 000+ лидов/день, портфель ~$200 млн/год (self-reported).</li>
+      <li><b>Belkins</b> (агентство №1 на Clutch) показывает механику на именованных кейсах: Autodesk — <span class="num">35 встреч за 4 мес</span>; Fire Safety — <span class="num">341 встреча / $300K+</span>; GE HealthCare — <span class="num">135 встреч за 7 мес</span>. Цифры — от самого агентства.</li>
+      <li><b>Clay</b> показывает, куда всё едет: «GTM-инженер». <span class="num">$100 млн Series C</span> при оценке <span class="num">$3,1 млрд</span> (CapitalG, авг 2025), выручка ×3 за год, 10 000+ клиентов вкл. OpenAI и Anthropic.</li>
+      <li><b>Тир A — согласен, ближе к S.</b> Лидоген — это апстрим-бутылочное горлышко для любого бизнеса. Но «лидоген» в понимании гуру = холодный спам, и он быстро обесценивается. Ценность в системе, не в отправке.</li>
+      <li><b>Твой удар сегодня:</b> у тебя с 15 апреля лежит замороженный «ВСЕ ЛИДЫ FINAL» по Dose. Это не проблема канала — это проблема доведения. Задание дня разморозит 10 контактов.</li>
+    </ol>
+  </div>
+
+  <!-- ============ TOC ============ -->
+  <h2 id="toc">Оглавление</h2>
+  <div class="toc">
+    <a href="#tldr">1 · TL;DR</a>
+    <a href="#plan">2 · План дня (60 мин)</a>
+    <a href="#lesson">3 · Урок: разбор мастеров</a>
+    <a href="#m1">— Aaron Ross</a>
+    <a href="#m2">— Alex Hormozi</a>
+    <a href="#m3">— Belkins</a>
+    <a href="#m4">— Clay</a>
+    <a href="#pattern">— Общий механизм</a>
+    <a href="#ai">4 · AI-угол + промпты</a>
+    <a href="#materials">5 · Материалы дня</a>
+    <a href="#projects">6 · Действия по проектам</a>
+    <a href="#task">7 · Задание дня</a>
+    <a href="#idea">8 · Мысль дня</a>
+  </div>
+
+  <!-- ============ ПЛАН ДНЯ ============ -->
+  <h2 id="plan">План дня — 60 минут</h2>
+  <table>
+    <tr><th>Этап</th><th>Время</th><th>Действие</th><th>Результат</th></tr>
+    <tr><td>Теория</td><td>15 мин</td><td>Прочитать разбор 4 мастеров ниже, выписать 1 механизм от каждого</td><td>4 приёма, которые можно применить к своим проектам</td></tr>
+    <tr><td>Насмотренность</td><td>12 мин</td><td>Открыть 2 кейса Belkins и видео Hormozi (материалы дня)</td><td>Понимание, как выглядит «встреча как KPI»</td></tr>
+    <tr><td>Практика</td><td>25 мин</td><td>Задание дня: разморозить 10 лидов Dose по чек-листу мастеров</td><td>10 контактов с персональной первой строкой, готовы к отправке</td></tr>
+    <tr><td>Фиксация</td><td>8 мин</td><td>Ответить на триггер-вопросы по замороженным (meclive, Auctions) + 1 вопрос о папке</td><td>Решение «жив/морг» по денежным линиям</td></tr>
+  </table>
+
+  <!-- ============ УРОК ============ -->
+  <h2 id="lesson">Урок дня: разбор мастеров лидогенерации</h2>
+
+  <p>Сегодня не теория «в вакууме». Я беру четырёх людей/компании, которые публично доказали, что умеют превращать незнакомцев в назначенные встречи, и вскрываю <b>что именно</b> они делают. Важно: лидоген легко продать как «магию нового канала». На деле все мастера монетизируют одно и то же — <b>предсказуемую, измеримую систему</b>. Отличается только рычаг: команда, объём, инфраструктура или AI. Разберём в хронологии — от того, кто придумал современный аутбаунд, до того, кто его сейчас автоматизирует.</p>
+
+  <div class="card warn mini"><b>Дисциплина достоверности (я ruthless, поэтому честно):</b> цифры Salesforce +$100M и портфель Hormozi $200M/год — <u>self-reported</u> самими героями (книги/сайты), не аудит. Кейсы Belkins — <u>маркетинговые кейсы самого агентства</u>, не независимая проверка. Оценка Clay $3,1 млрд — из Crunchbase (независимо). Точная сумма выхода Gym Launch <b>неоднозначна</b>: в разных источниках $42–46 млн. Всё это отмечено рядом с фактом.</p></div>
+
+  <h3 id="m1">1. Aaron Ross — Predictable Revenue: тот, кто изобрёл SDR</h3>
+  <p>В начале 2000-х в Salesforce Аарон Росс сделал вещь, которая сегодня кажется очевидной, а тогда была ересью: <b>разделил отдел продаж на роли</b>. Раньше один менеджер и искал клиентов, и звонил, и закрывал, и вёл — всё сразу и всё плохо. Росс разнёс это на три функции:</p>
+  <ul>
+    <li><b>SDR / прорабы лидов</b> — только генерят и квалифицируют новых лидов через холодный аутбаунд. Ничего не закрывают.</li>
+    <li><b>AE / клоузеры</b> — только доводят до сделки уже квалифицированные встречи.</li>
+    <li><b>Account-менеджеры</b> — только удерживают и растят текущих.</li>
+  </ul>
+  <p>Второе изобретение — <b>«Cold Calling 2.0»</b>: не долбить холодные звонки вслепую, а слать короткое письмо на верх компании с одним вопросом — «кто у вас отвечает за X?». Ответ-«переадресация» превращал холодный контакт в тёплый. По данным Predictable Revenue, этот механизм добавил Salesforce <span class="num">$100 млн</span> регулярной выручки (self-reported, но это каноничная история из книги 2011 г., которую индустрия не оспаривает). <b>Переносимый урок для тебя:</b> лидоген — это <u>отдельная функция</u>, а не «когда будет время между проектами». Ты делаешь всё сам по 10 проектам сразу — у тебя нет ни специализации, ни предсказуемого движка. Один час в день в роли «только SDR по Dose» даст больше, чем неделя размазанной активности.</p>
+
+  <h3 id="m2">2. Alex Hormozi — $100M Leads: систематизатор для основателя</h3>
+  <p>Если Росс — про команду, то Hormozi (книга «$100M Leads», 2023) — про одиночку и малый бизнес. Он свёл <b>весь</b> лидоген к четырём способам, которых физически больше не существует — «Core Four»:</p>
+  <table>
+    <tr><th>#</th><th>Способ</th><th>Кому пишешь / кто видит</th><th>Формат</th></tr>
+    <tr><td>1</td><td>Тёплый аутбаунд</td><td>те, кто тебя уже знает</td><td>1-на-1</td></tr>
+    <tr><td>2</td><td>Публичный контент</td><td>незнакомцы, много сразу</td><td>1-на-много</td></tr>
+    <tr><td>3</td><td>Холодный аутбаунд</td><td>незнакомцы лично</td><td>1-на-1</td></tr>
+    <tr><td>4</td><td>Платный трафик</td><td>незнакомцы, много сразу</td><td>реклама</td></tr>
+  </table>
+  <p>Дальше — <b>«Lead Getters»</b> (рычаги масштаба, чтобы не ты один это делал): клиенты (рефералы), сотрудники, агентства, аффилиаты. И <b>«Rule of 100»</b> — делай 100 primary-действий по лидогену <u>каждый день</u> (100 писем, или 100 сообщений, или 100 минут контента). Плюс доктрина <b>лид-магнита</b>: дай бесплатно ценность, за которую <u>не стыдно было бы взять деньги</u> — тогда получаешь контакт. По собственным данным Hormozi, эта система даёт 20 000+ лидов/день и портфель ~$200 млн/год across 10 компаний (self-reported; Gym Launch он вышел на ~$42–46 млн — <b>неоднозначно</b>). <b>Переносимый урок:</b> тебе не нужен новый канал. Тебе нужны <u>объём и постоянство</u> на тех четырёх, что есть, плюс лид-магнит. «Rule of 100» — прямое противоядие твоему «кручусь по кругу»: она заменяет вопрос «что запустить нового» на «сделал ли я сегодня 100 действий по одному активу».</p>
+
+  <h3 id="m3">3. Belkins — продуктизированное B2B-агентство: механика на цифрах</h3>
+  <p>Belkins (осн. 2017, Михаил Максимов и Владислав Подоляко) — многократно агентство №1 по лидогену на Clutch. Это «Разбор мастеров» в чистом виде: публичные <b>именованные</b> кейсы с числами. Что показывают их же данные (маркетинговые кейсы агентства, не аудит):</p>
+  <table>
+    <tr><th>Клиент</th><th>Результат</th><th>Срок</th></tr>
+    <tr><td>Autodesk (SaaS/стройка)</td><td>35 встреч, 110% KPI</td><td>4 мес</td></tr>
+    <tr><td>Fire Safety &amp; Protection</td><td>341 встреча, $300K+ закрытой выручки</td><td>8 мес</td></tr>
+    <tr><td>GE HealthCare</td><td>135 личных встреч, 112% ср. KPI/мес</td><td>7 мес</td></tr>
+    <tr><td>Alectric (солар, Канада→США)</td><td>150 встреч, 14 сделок в пайплайне</td><td>12 мес</td></tr>
+    <tr><td>Видео-агентство</td><td>72 встречи, ~$60 000 сделок</td><td>3 мес</td></tr>
+  </table>
+  <p>Механизм под капотом одинаков во всех кейсах: (1) узкий ICP; (2) инфраструктура доставляемости — много доменов и ящиков, прогрев, чистка; (3) персонализация на масштабе; (4) безжалостный фоллоу-ап; (5) метрика — <b>назначенные встречи</b>, не открытия и не клики. Belkins стабильно выдаёт клиенту 30–40+ встреч в месяц. <b>Переносимый урок:</b> у тебя уже есть сырьё для ровно такой машины — список «ВСЕ ЛИДЫ FINAL» по Dose (коворкинги BCN/Валенсия). Belkins бы из него сделал 30 встреч. Он лежит нетронутым с 15 апреля.</p>
+
+  <h3 id="m4">4. Clay — GTM-инженерия: куда едет весь навык</h3>
+  <p>Clay (осн. 2017, Карим Амин и Варун Ананд) — это будущее лидогена в цифрах. Не человек, который звонит, а человек, который <b>строит систему</b>: она исследует тысячи проспектов, обогащает из 150+ источников и персонализирует аутрич с помощью AI-агентов. Факты (Crunchbase, 5 авг 2025 — независимый источник): <span class="num">$100 млн</span> Series C, оценка удвоилась до <span class="num">$3,1 млрд</span> (вёл CapitalG от Alphabet), всего привлечено $204 млн, выручка «на треке ×3 за год», 10 000+ клиентов включая OpenAI, Anthropic, Canva, Intercom. Clay же и придумал термин <b>«GTM-инженер»</b> в 2023-м — «они кодят не софт, а выручку». <b>Переносимый урок именно для тебя:</b> раньше рычаг был «нанять 10 SDR». Теперь — «один оператор + Clay/AI делает работу десяти». Ты технарь, собираешь приложения на Claude Code — GTM-инженерия это точное пересечение твоего кода и high-income навыка. Там, где раньше «человек незаменим», теперь человек = архитектор системы.</p>
+
+  <h3 id="pattern">Синтез: один механизм под четырьмя масками</h3>
+  <p>Собери четверых вместе — и виден инвариант. Все монетизируют предсказуемую систему «незнакомец → назначенный разговор». Меняется только рычаг эпохи:</p>
+  <table>
+    <tr><th>Мастер</th><th>Рычаг</th><th>Эпоха</th><th>Что забрать себе</th></tr>
+    <tr><td>Aaron Ross</td><td>специализация команды</td><td>2000-е</td><td>лидоген — отдельная роль, час/день</td></tr>
+    <tr><td>Hormozi</td><td>объём + лид-магниты</td><td>2020-е</td><td>Core Four + Rule of 100</td></tr>
+    <tr><td>Belkins</td><td>инфраструктура + процесс</td><td>агентство</td><td>KPI = встречи, узкий ICP</td></tr>
+    <tr><td>Clay</td><td>AI-автоматизация</td><td>2025 фронтир</td><td>строй систему, а не дёргай вручную</td></tr>
+  </table>
+  <p>Константа у всех: <b>ясность ICP, оффер/лид-магнит, объём, фоллоу-ап и встречи как единственный честный KPI</b>. Никто не нашёл секретный канал — они переиграли остальных на скучных фундаментах. Именно поэтому лидоген — тир A: он апстрим для любого бизнеса (без лидов и продавать нечего). Единственный честный минус: «лидоген» как его продают гуру = холодный спам, который в 2025–2026 стремительно обесценивается (доставляемость падает, AI-спам всюду). Ценность A-уровня — в системе, ICP и оффере, а не в кнопке «отправить».</p>
+
+  <!-- ============ AI-УГОЛ ============ -->
+  <h2 id="ai">AI-угол: как применить AI к сегодняшней теме</h2>
+  <div class="card ai">
+    <ul>
+      <li><b>Reverse-engineering мастеров.</b> Скорми AI кейс Belkins или главу Hormozi и попроси вытащить пошаговый плейбук под твой конкретный проект — за 5 минут получаешь то, что мастер продаёт за деньги.</li>
+      <li><b>GTM-инженерия «на минималках» (путь Clay).</b> Не покупая Clay: связка ChatGPT/Claude + Sheets. AI генерит ICP-гипотезу, ищет 50 контактов, пишет персональную первую строку под каждого. Один оператор = работа маленького SDR-отдела.</li>
+      <li><b>Лид-магнит за час (шаг Hormozi).</b> AI собирает бесплатный ценный актив: для Dose B2B — «аудит совместимости и эко-следа капсул для вашей кофейни»; для Mariachi — «гайд по подбору размера и уходу за ручным ковром»; для meclive — «недельный risk-snapshot по региону».</li>
+      <li><b>Персонализация на масштабе.</b> AI читает сайт/LinkedIn проспекта и пишет первую строку, которая доказывает «я смотрел именно на тебя» — то, чем Belkins бьёт по open/reply.</li>
+      <li><b>Rule of 100 без выгорания.</b> AI-шаблонизатор + твоя правка: 100 действий/день реальны, когда черновик делает машина, а ты добавляешь человеческое.</li>
+    </ul>
+    <h4>Промпт 1 — плейбук мастера под Dose B2B</h4>
+    <pre>Ты — GTM-инженер уровня Belkins. Мой продукт: биоразлагаемые
+кофейные капсулы Dose (dosecoffee.es), рынок — Испания, B2B
+(кофейни, коворкинги, офисы, HoReCa).
+1) Собери узкий ICP одним абзацем (кто идеальный клиент и почему).
+2) Дай Core Four Hormozi под этот ICP: по 1 конкретному действию
+   на каждый из 4 способов.
+3) Напиши холодное письмо в стиле "Cold Calling 2.0" Аарона Росса
+   (короткое, один вопрос "кто отвечает за закупку кофе").
+4) KPI и как считать встречи. Без воды, по-русски.</pre>
+    <h4>Промпт 2 — лид-магнит для high-ticket (Mariachi)</h4>
+    <pre>Мой продукт: ковры ручной работы премиум (mariachiart.com),
+high-ticket, длинный цикл сделки. Придумай 3 лид-магнита по
+доктрине Hormozi ("ценность, за которую не стыдно взять деньги"),
+каждый — с названием, что внутри, и call-to-action, который
+отдаёт контакт. Формат под холодную аудиторию дизайнеров/
+архитекторов (Lead Getter = аффилиаты). По-русски.</pre>
+    <h4>Промпт 3 — превратить кейс мастера в 30-дневный план</h4>
+    <pre>Вот механика Belkins (узкий ICP → инфраструктура ящиков →
+персонализация → фоллоу-ап → KPI=встречи). Построй мне
+30-дневный план размолозки лидов meclive.com (мониторинг
+Ближнего Востока, B2B-подписка): по неделям, с числом действий
+в день по Rule of 100 и метрикой на выходе. Отметь, где я как
+один человек — узкое горло, и что отдать AI.</pre>
+  </div>
+
+  <!-- ============ МАТЕРИАЛЫ ============ -->
+  <h2 id="materials">Материалы дня — 6 проверенных источников</h2>
+  <p class="mini">Все ссылки открыты и проверены фетчем 16.07.2026. Ни одна не повторяет материалы Пн/Вт/Ср этой недели.</p>
+
+  <div class="mat"><b>1. Predictable Revenue — «Cold Calling 2.0 / $100M best practices»</b> <span class="tag t-ok">текст · 6 мин</span><br>
+  <a href="https://predictablerevenue.com/get-started/">predictablerevenue.com/get-started</a><br>
+  Первоисточник истории Аарона Росса: как SDR-модель и «Cold Calling 2.0» добавили Salesforce $100 млн выручки. Отсюда — вся современная роль SDR. Читать как манифест специализации.</div>
+
+  <div class="mat"><b>2. Crunchbase — Clay поднял $100M при оценке $3,1 млрд</b> <span class="tag t-ok">свежий отчёт · 5 мин</span><br>
+  <a href="https://news.crunchbase.com/venture/ai-powered-gtm-startup-clay-valuation-doubles-capitalg/">news.crunchbase.com/venture/ai-powered-gtm-startup-clay-valuation-doubles-capitalg</a><br>
+  Независимые цифры (5 авг 2025): Series C, оценка ×2 за 6 мес, выручка ×3 за год, 10 000+ клиентов, коинировали роль «GTM-инженер». Смотреть, куда двигается весь навык лидогена.</div>
+
+  <div class="mat"><b>3. Belkins — база кейсов B2B-лидогена</b> <span class="tag t-ok">кейсы · 10 мин</span><br>
+  <a href="https://belkins.io/case-studies">belkins.io/case-studies</a><br>
+  Именованные клиенты + числа: Autodesk (35 встреч/4мес), Fire Safety (341/$300K+), GE HealthCare (135/7мес), солар Alectric (150 встреч). Как выглядит «встреча как KPI». Помни: цифры от самого агентства.</div>
+
+  <div class="mat"><b>4. Jonathan Rintala — конспект «$100M Leads» Hormozi</b> <span class="tag t-ok">текст · 12 мин</span><br>
+  <a href="https://jonathanrintala.com/book-summary/100-million-dollar-leads/">jonathanrintala.com/book-summary/100-million-dollar-leads</a><br>
+  Разбор доктрины лид-магнита по шагам (7 шагов), Core Four, что такое engaged lead. Лучший бесплатный вход в систему Hormozi, если не читал книгу.</div>
+
+  <div class="mat"><b>5. Alex Hormozi — «$100M Leads Launch» (видео, его канал)</b> <span class="tag t-ok">видео · 20 мин</span><br>
+  <a href="https://www.youtube.com/watch?v=k834E6OTGTM">youtube.com/watch?v=k834E6OTGTM</a><br>
+  Сам Hormozi раскладывает Core Four и озвучивает цифры портфеля ($200M/год, 10 компаний, крупнейшая $100M — self-reported). Насмотренность на объём и простоту системы.</div>
+
+  <div class="mat"><b>6. Acquisition.com — бесплатный курс «Leads» от Hormozi</b> <span class="tag t-ok">курс · по времени</span><br>
+  <a href="https://www.acquisition.com/training/leads">acquisition.com/training/leads</a><br>
+  Его собственный бесплатный тренинг по лидогену (то, что он раньше продавал за деньги внутри Gym Launch). Практический разбор Core Four и лид-магнитов. Смотреть после конспекта №4.</div>
+
+  <!-- ============ ПРОЕКТЫ ============ -->
+  <h2 id="projects">Действия по проектам — статус-чек под навык «лидоген»</h2>
+  <p class="mini">Статусы — по памяти портфеля (замер 06.07.2026) + projects-review. Проектные папки в этой сессии не примонтированы, поэтому даты не пересканированы — если что-то уже сдвинулось, поправь.</p>
+  <table>
+    <tr><th>Проект</th><th>Статус</th><th>Действие на сегодня (через призму мастеров)</th></tr>
+    <tr><td>Dose — «ВСЕ ЛИДЫ FINAL»</td><td><span class="tag t-fz">заморожен с 15.04</span></td><td>Разморозить по Belkins-механике: ICP одной строкой + 10 контактов с персональной первой строкой (это задание дня).</td></tr>
+    <tr><td>Mariachi Art (сайт + лиды)</td><td><span class="tag t-ok">активен (QA/сайт)</span></td><td>High-ticket → нужен лид-магнит Hormozi + Lead Getter «аффилиаты» (дизайнеры/архитекторы). Промпт 2.</td></tr>
+    <tr><td>BestSpain (Real Estate Desk)</td><td><span class="tag t-ok">самый активный</span></td><td>Это чистый B2B-лидоген-продукт. Определи узкий ICP (кто платит за OSINT по недвижимости) — по Россу это шаг №0.</td></tr>
+    <tr><td>meclive.com</td><td><span class="tag t-fz">заморожен с 15.04</span></td><td>Триггер ниже: жив/морг + первый шаг.</td></tr>
+    <tr><td>grind-dose-app</td><td><span class="tag t-ok">активен (01.07)</span></td><td>Приложение может быть лид-магнитом для Dose B2B (Hormozi: софт как магнит). Свяжи с воронкой лидов.</td></tr>
+    <tr><td>Humagotchi / MyKidAtelier</td><td><span class="tag t-ok">активны</span></td><td>Пока продукт, не лидоген. Не распыляйся — сегодня фокус на денежных линиях ниже.</td></tr>
+  </table>
+
+  <h3>Фокус дня (ротация: день 11)</h3>
+  <div class="card">
+    <p><b>Фокус 1 — Mariachi Art (лидоген high-ticket).</b> Ковры ручной работы — длинный цикл, высокий чек. Аутбаунд «в лоб» не работает; работает лид-магнит + аффилиаты.</p>
+    <ol>
+      <li>Определи ICP одной строкой: кто покупает ковёр за €X — частник, дизайнер интерьера или архитектурная студия?</li>
+      <li>Выбери Lead Getter = аффилиаты: 10 дизайнеров/студий, кому выгодно рекомендовать твой ковёр (есть же «EU Designers Database»).</li>
+      <li>Собери 1 лид-магнит (Промпт 2): напр. «гайд по подбору ковра под проект + бесплатный подбор размера».</li>
+      <li>Черновик первого сообщения аффилиату (ценность им, не тебе).</li>
+      <li>Метрика: не «отправлено», а «сколько ответили = хотят обсудить».</li>
+    </ol>
+    <p><b>Фокус 2 — Dose «ВСЕ ЛИДЫ FINAL» (денежный замороженный актив).</b> См. задание дня — это твой Belkins-эксперимент на реальном списке.</p>
+  </div>
+
+  <h3>Замороженные — триггер «жив или морг»</h3>
+  <div class="card dead">
+    <p><b>meclive.com</b> (заморожен с 15.04, ~13 недель). Вопрос в лоб: он <u>жив</u> или <u>морг</u>? Если жив — первый шаг: 1 строка ICP (кто платит за мониторинг Ближнего Востока — фонды? страховщики? корпоративная безопасность?) + 5 контактов. Если морг — напиши это явно и вычеркни, чтобы не висел якорем.</p>
+    <p><b>Auctions / «AUKCIONI AGREGATOR»</b> (заморожен с 15.04, есть MVP). Жив/морг? Если жив — один шаг: кто первый платящий пользователь агрегатора аукционов и как его найти по Core Four.</p>
+  </div>
+
+  <h3>Вопрос о неопознанной папке</h3>
+  <div class="card">
+    <p>Сегодня уточняю одну: <b>«GORITURI»</b> — что это за проект и жив ли он? (Дополняю реестр по одной папке в день, чтобы закрыть «криптичные имена».)</p>
+  </div>
+
+  <!-- ============ ЗАДАНИЕ ============ -->
+  <h2 id="task">Задание дня — 25 минут, разморозка лидов Dose</h2>
+  <div class="card">
+    <p>Применяем чек-лист мастеров к <b>одному</b> денежному замороженному активу — списку «ВСЕ ЛИДЫ FINAL» по Dose. Не «поработать над лидогеном вообще», а конкретные 10 контактов.</p>
+    <ul class="chk">
+      <li><input type="checkbox"> Открыл список «ВСЕ ЛИДЫ FINAL» (коворкинги/кофейни BCN и Валенсия).</li>
+      <li><input type="checkbox"> Написал ICP одной строкой (Belkins-шаг): «Идеальный клиент Dose — это ____, потому что ____».</li>
+      <li><input type="checkbox"> Выбрал 1 способ из Core Four на сегодня (рекомендую холодный аутбаунд — у тебя есть контакты).</li>
+      <li><input type="checkbox"> Взял топ-10 контактов из списка.</li>
+      <li><input type="checkbox"> Для каждого написал 1 персональную первую строку (можно через Промпт 1 + твоя правка) — доказывает «я смотрел на тебя».</li>
+      <li><input type="checkbox"> Сформулировал 1 вопрос в стиле Cold Calling 2.0: «кто у вас отвечает за закупку кофе/капсул?».</li>
+    </ul>
+    <p><b>Критерий «сделано»:</b> 10 контактов, у каждого — персональная первая строка и один вопрос, готовы к отправке. Не обязательно отправлять сегодня — обязательно <u>подготовить</u>. Это первый реальный сдвиг замороженного с 15 апреля актива.</p>
+  </div>
+
+  <!-- ============ МЫСЛЬ ============ -->
+  <h2 id="idea">Мысль дня</h2>
+  <div class="card">
+    <p class="big">Мастера не нашли секретный канал — они довели до конца скучную систему.</p>
+    <p>ICP → оффер → объём → фоллоу-ап → встречи. Твой список лидов Dose лежит с 15 апреля. Это не проблема канала. Это проблема доведения — ровно та, из-за которой ты «крутишься по кругу 2 года». Сегодня 10 контактов ломают этот круг.</p>
+  </div>
+
+  <div class="foot">
+    День 11/133 · Неделя 2/19 (круг 1) · Lead Generation (тир A) · Разбор мастеров<br>
+    Следующий выпуск (Пт, 17.07) — практикум: одно задание на лидоген под твои проекты.<br>
+    Проработка сегодняшнего: ~60 минут.
+  </div>
+
+</div>
+</body>
+</html>

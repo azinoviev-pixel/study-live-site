@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>День 3 · Sales · AI-стек 2026 · 08.07.2026</title>
+<style>
+  :root{--bg:#0e1013;--card:#171a20;--card2:#1d212a;--line:#2a2f3a;--text:#e9e9e2;--muted:#9aa2ad;--accent:#ff8b2d;--accent2:#ffb26b;--good:#6fd08c;--warn:#ffcf5c;--bad:#ff6b6b;--blue:#6fb1ff}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--text);font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}
+  .wrap{max-width:820px;margin:0 auto;padding:30px 20px 90px}
+  h1{font-size:25px;margin:8px 0 4px}
+  h2{font-size:20px;color:var(--accent2);margin:30px 0 12px;border-bottom:1px solid var(--line);padding-bottom:6px;scroll-margin-top:14px}
+  h3{font-size:17px;color:var(--accent2);margin:20px 0 8px}
+  .meta{color:var(--muted);font-size:14px}
+  .head-card{background:linear-gradient(135deg,#1b1f27,#141821);border:1px solid var(--line);border-radius:16px;padding:20px 22px;margin-top:10px}
+  .badges{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+  .b{display:inline-block;border-radius:99px;padding:3px 12px;font-size:13px;font-weight:600;background:var(--card2);border:1px solid var(--line)}
+  .b.tier{background:rgba(111,208,140,.16);color:var(--good);border-color:transparent}
+  .b.type{background:rgba(111,177,255,.14);color:var(--blue);border-color:transparent}
+  .bar{height:9px;background:var(--card2);border-radius:99px;overflow:hidden;margin:14px 0 4px}
+  .bar>i{display:block;height:100%;width:2.26%;background:linear-gradient(90deg,var(--accent),var(--accent2))}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 20px;margin:14px 0}
+  .toc{font-size:14px;color:var(--muted)}
+  .toc a{color:var(--accent2);text-decoration:none;margin-right:4px}
+  .toc a:hover{text-decoration:underline}
+  table{width:100%;border-collapse:collapse;margin:12px 0;font-size:13.5px}
+  th,td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
+  th{background:var(--card2);color:var(--accent2);font-size:13px}
+  tr:nth-child(even) td{background:rgba(255,255,255,.02)}
+  ul,ol{padding-left:22px}li{margin-bottom:7px}
+  a{color:var(--blue)}
+  code{background:#0b0d11;border:1px solid var(--line);border-radius:5px;padding:1px 6px;font-size:13px;color:var(--accent2)}
+  pre{background:#0b0d11;border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:8px;padding:12px 14px;overflow-x:auto;font-size:12.5px;line-height:1.5;color:#d7dbe2;white-space:pre-wrap}
+  .pill{display:inline-block;border-radius:99px;padding:1px 9px;font-size:11.5px;font-weight:600}
+  .pill.g{background:rgba(111,208,140,.15);color:var(--good)}
+  .pill.y{background:rgba(255,207,92,.15);color:var(--warn)}
+  .pill.r{background:rgba(255,107,107,.15);color:var(--bad)}
+  .dot{display:inline-block;width:9px;height:9px;border-radius:99px;margin-right:5px}
+  .g{background:var(--good)}.y{background:var(--warn)}.r{background:var(--bad)}
+  .src{color:var(--muted);font-size:12px}
+  .callout{background:var(--card2);border-left:3px solid var(--accent);border-radius:0 10px 10px 0;padding:10px 15px;margin:12px 0}
+  .warn-callout{background:rgba(255,107,107,.07);border-left:3px solid var(--bad);border-radius:0 10px 10px 0;padding:10px 15px;margin:12px 0}
+  .good-callout{background:rgba(111,208,140,.07);border-left:3px solid var(--good);border-radius:0 10px 10px 0;padding:10px 15px;margin:12px 0}
+  .kbd{font-size:14px}
+  label.chk{display:flex;gap:9px;align-items:flex-start;margin:7px 0;cursor:pointer}
+  label.chk input{margin-top:5px}
+  .big{font-size:18px;font-weight:700;color:var(--accent)}
+  .mut{color:var(--muted)}
+  details{background:var(--card2);border:1px solid var(--line);border-radius:8px;padding:8px 14px;margin:8px 0}
+  summary{cursor:pointer;color:var(--accent2);font-weight:600}
+  hr{border:none;border-top:1px solid var(--line);margin:26px 0}
+  .foot{color:var(--muted);font-size:12.5px;text-align:center;margin-top:30px}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<!-- ===== ШАПКА ===== -->
+<div class="head-card">
+  <div class="meta">Среда · 08.07.2026 · выпуск дня</div>
+  <h1>AI-стек продаж 2026: что реально автоматизируется, а что нет</h1>
+  <div class="badges">
+    <span class="b">Неделя 1/19 · круг 1</span>
+    <span class="b tier">Sales · A-тир</span>
+    <span class="b">Среда</span>
+    <span class="b type">Тип: AI-стек 2026</span>
+  </div>
+  <div class="bar"><i></i></div>
+  <div class="meta">День 3 из 133 · 2,3% программы пройдено</div>
+</div>
+
+<div class="card toc">
+  <b style="color:var(--text)">На странице:</b>
+  <a href="#tldr">TL;DR</a> ·
+  <a href="#plan">План дня</a> ·
+  <a href="#lesson">Урок</a> ·
+  <a href="#ai">AI-угол</a> ·
+  <a href="#mat">Материалы</a> ·
+  <a href="#proj">Проекты</a> ·
+  <a href="#task">Задание</a> ·
+  <a href="#idea">Мысль дня</a>
+</div>
+
+<!-- ===== TL;DR ===== -->
+<h2 id="tldr">Дайджест (TL;DR)</h2>
+<div class="card">
+<ul>
+  <li>Стек продаж 2026 — это <b>5 слоёв</b>: данные/обогащение → таргет → outreach/секвенции → conversation intelligence → CRM + агенты/форкаст. AI зашёл в каждый, но <b>не одинаково глубоко</b>.</li>
+  <li>AI забрал <b>механическую половину</b> продаж: ресёрч, обогащение, черновики, заметки со звонков, апдейт CRM, квоутинг. Salesforce на себе: агенты сокращают ресёрч <b>−34%</b>, черновики писем <b>−36%</b>, время квоутинга <b>−75%</b> <span class="src">(Salesforce, офиц.)</span>.</li>
+  <li><b>Половину суждения</b> AI не забрал: дискавери, возражения, доверие, closing, дисциплина deliverability. Здесь маржа человека — и она <b>растёт</b>.</li>
+  <li>Миф «автономный AI SDR заменит человека» в 2026 <b>не подтвердился</b>: рынок откатился к гибриду. Кейс из обзора: фаундер купил 3 AI-SDR, разослал ~20 000 писем за 6 недель → <b>2 ответа</b> <span class="src">(обзор 2026, иллюстрация)</span>.</li>
+  <li>Бенчмарк по холоду с AI: <b>3–8% reply, 1–3% встреч</b> — и только на верифицированных данных и прогретых доменах <span class="src">(Instantly 2026)</span>. Всё, что выше — это сигналы, а не «магия AI».</li>
+  <li>Для соло-фаундера правильный стек стоит <b>$0–200/мес</b>, а не $1 000–3 000 за автономного SDR. Не покупай ракету, чтобы доехать до соседней улицы.</li>
+  <li>Тир навыка не падает от AI. AI обесценил <b>рутину</b> внутри Sales, а не <b>навык</b>. A-тир держится — при условии, что ты владеешь суждением, а не только кнопками.</li>
+  <li>Задание дня: обогатить и написать первое касание по <b>5 замороженным лидам Dose</b> с помощью AI — за 25 минут. Это твой полигон и твой мёртвый денежный груз одновременно.</li>
+</ul>
+</div>
+
+<!-- ===== ПЛАН ДНЯ ===== -->
+<h2 id="plan">План дня (≈70 минут)</h2>
+<div class="card">
+<table>
+  <tr><th>Этап</th><th>Время</th><th>Действие</th><th>Результат</th></tr>
+  <tr><td>1. Теория</td><td>20 мин</td><td>Прочитать «Урок дня» + разметить, какой слой стека у тебя вообще не закрыт</td><td>Понимаешь карту стека и свою дыру в нём</td></tr>
+  <tr><td>2. Инвентаризация</td><td>10 мин</td><td>Выписать, чем ты сейчас продаёшь (CRM? обогащение? заметки?) — честно, по факту</td><td>Список: что есть / чего нет / за что зря платишь</td></tr>
+  <tr><td>3. Материалы</td><td>15 мин</td><td>Видео Smartlead (13 мин) ИЛИ отчёт SignalFire — на выбор</td><td>1 конкретная идея, что внедрить</td></tr>
+  <tr><td>4. Практика</td><td>25 мин</td><td>Задание дня: AI-обогащение + первое касание по 5 лидам Dose</td><td>5 черновиков сообщений, готовых к правке и отправке</td></tr>
+</table>
+<div class="mut" style="font-size:13px">Минимум на сегодня, если совсем нет времени: только этап 4. Живые лиды важнее теории.</div>
+</div>
+
+<!-- ===== УРОК ДНЯ ===== -->
+<h2 id="lesson">Урок дня</h2>
+
+<div class="card">
+<h3>1. Карта стека: 5 слоёв, а не «одна AI-кнопка»</h3>
+<p>Когда говорят «AI в продажах», в голове каша: ChatGPT, какие-то боты, Salesforce что-то там. Разложим на слои. Сделка проходит через них слева направо, и на каждом слое свои инструменты и своя глубина AI.</p>
+<table>
+  <tr><th>Слой</th><th>Что делает</th><th>Инструменты 2026</th><th>Цена (ориентир)</th></tr>
+  <tr><td><b>1. Данные / обогащение</b></td><td>Найти компанию, контакт, email, телефон, сигналы (найм, раунд, смена CTO)</td><td>Apollo, Clay, ZoomInfo, LinkedIn Sales Nav</td><td>Clay Free–$185/мес; Apollo от ~$49–59/место <span class="pill y">неоднозначно</span></td></tr>
+  <tr><td><b>2. Таргет / скоринг</b></td><td>Отобрать, кому вообще звонить; приоритизировать лиды</td><td>AI lead scoring (Apollo, HubSpot Breeze), Clay-воркфлоу</td><td>часто внутри CRM/платформы</td></tr>
+  <tr><td><b>3. Outreach / секвенции</b></td><td>Черновики писем, персонализация, многошаговые касания, диалер</td><td>Apollo, Instantly, Smartlead, Outreach, Salesloft</td><td>$30–100/место/мес</td></tr>
+  <tr><td><b>4. Conversation intelligence</b></td><td>Запись, расшифровка, заметки, разбор звонков, коучинг</td><td>Gong, Fireflies, Fathom, Otter, Apollo</td><td>Fathom/Fireflies есть free; Gong — enterprise <span class="pill y">цена по запросу</span></td></tr>
+  <tr><td><b>5. CRM + агенты / форкаст</b></td><td>Хранить сделки, автоапдейт, квоутинг, прогноз, «агенты» по лидам</td><td>Salesforce Agentforce, HubSpot Breeze, Pipedrive AI</td><td>HubSpot есть free; Agentforce — enterprise</td></tr>
+</table>
+<p class="mut" style="font-size:13px">Цены — ориентир по обзорам и офиц. страницам на 08.07.2026; вендоры их часто меняют, перед покупкой проверяй на сайте.</p>
+</div>
+
+<div class="card">
+<h3>2. Что AI реально автоматизирует — «механическая половина»</h3>
+<p>Есть удобная рамка (её формулируют практики в 2026): продажи делятся на <b>механическую половину</b> и <b>половину суждения</b>. AI почти бесплатно закрыл первую.</p>
+<ul>
+  <li><b>Ресёрч и обогащение.</b> То, на что уходил час — теперь минуты. Salesforce на своих данных: агенты ожидаемо сокращают время ресёрча прослойки лидов на <b>34%</b>, черновики писем — на <b>36%</b> <span class="src">(State of Sales 2026, опрос 4 050 продавцов)</span>.</li>
+  <li><b>Черновики и персонализация.</b> Первый вариант письма, follow-up, переписка под тон — это LLM делает мгновенно. Но именно <b>черновик</b>, не финал (об этом ниже).</li>
+  <li><b>Заметки со звонков.</b> Fireflies/Fathom пишут расшифровку, саммари, action items — ты не отвлекаешься на конспект и слушаешь клиента. HubSpot прямо называет это высвобождением времени на «человеческую» часть.</li>
+  <li><b>Апдейт CRM и квоутинг.</b> Самая ненавистная рутина. Salesforce Agentforce на себе: время квоутинга <b>−75%</b>, кликов <b>−87%</b> <span class="src">(Agentforce for Revenue, офиц.)</span>. Причина боли по Deloitte: <b>71%</b> B2B-руководителей мучаются с ручными разрозненными процессами, <b>13%</b> сделок теряются из-за несшитых инструментов.</li>
+</ul>
+<div class="callout">Вывод слоя: всё, что <b>повторяемо и не требует чтения человека</b>, AI делает дешевле и быстрее тебя. Держать это на себе в 2026 — жечь единственный невосполнимый ресурс, время.</div>
+</div>
+
+<div class="card">
+<h3>3. Где человек незаменим — «половина суждения»</h3>
+<p>А вот вторую половину AI не забрал, и это принципиально для A-тира навыка. SignalFire (VC, обзор октября 2025, реальные внедрения) прямо разложил, где AI ломается:</p>
+<ul>
+  <li><b>Глубокий дискавери и возражения.</b> Когда надо копать «зачем на самом деле», работать со страхом, безопасностью, ценой, кастомным кейсом — AI звучит жёстко и лагово. Люди выигрывают.</li>
+  <li><b>Доверие и closing.</b> Решение отдать деньги человек принимает про человека. Голосовой бот на холодную «звучит фейково», латентность выдаёт машину.</li>
+  <li><b>Дисциплина deliverability и право.</b> Холодный AI-outbound юридически рискован (TCPA, согласие, автодозвон, клон голоса) и легко убивает репутацию домена. Это <b>новый</b> провал, которого не было до AI.</li>
+</ul>
+<div class="good-callout">Что работает по SignalFire: AI как <b>ресёрч-агент</b> (Clay, Unify, Rox ищут сигналы) + человек пишет и закрывает. Гибрид даёт <b>+25–30% к конверсии</b> just за счёт лучшей квалификации и скоринга лидов, а не за счёт «AI пишет за меня».</div>
+</div>
+
+<div class="card">
+<h3>4. Ловушка автономного «AI SDR»</h3>
+<p>Главный скам-нарратив 2025 — «купи AI SDR (11x, Artisan) за цену одного человека, получи 10× выхлоп, уволь отдел». В 2026 пузырь сдулся: рынок массово откатился к гибриду или к людям.</p>
+<div class="warn-callout">Иллюстрация из обзора 2026: фаундер купил три места AI-SDR, ждал «цифрового рэпа», который сам ресёрчит, пишет, шлёт и бронирует встречи. За 6 недель — ~<b>20 000 писем</b>, на выходе <b>2 ответа</b>: один «отпишите меня», второй — конкурент, заметивший, что копирайт знакомый. <span class="src">(анекдотично, но типично)</span></div>
+<p>Что говорят цифры трезво:</p>
+<ul>
+  <li>Реальный бенчмарк AI-холода: <b>3–8% reply, 1–3% встреч</b> — и <b>только</b> на верифицированных данных и прогретых доменах <span class="src">(Instantly 2026 Cold Email Benchmark)</span>.</li>
+  <li>Дженерик-рассылка по холодному списку отвечает <b>~3–5%</b>; касание на реальном сигнале (раунд, новый VP) — <b>~15–25%</b> <span class="src">(обзоры 2025–2026, зависит от списка — <span class="pill y">неоднозначно</span>)</span>.</li>
+</ul>
+<p>Формула провала простая: <b>AI сделал механическую половину почти бесплатной, но половину суждения бесплатной не сделал — и добавил новый способ всё сломать</b> (коллапс deliverability). Автономная версия обычно не стоит того.</p>
+</div>
+
+<div class="card">
+<h3>5. Минимальный стек соло-фаундера (это про тебя, Антон)</h3>
+<p>Тебе не нужен 11x за $1 000–3 000/мес. Тебе нужен дешёвый стек, который закрывает 5 слоёв на объёме одного человека:</p>
+<table>
+  <tr><th>Слой</th><th>Что взять соло</th><th>Стоимость</th></tr>
+  <tr><td>Данные/обогащение</td><td>Apollo (стартовый) или Clay Free/Launch под точечные сигналы</td><td>$0–185/мес</td></tr>
+  <tr><td>Outreach</td><td>Apollo-секвенции или ручной первый выпуск (у тебя маленький объём — ручной точечный лучше)</td><td>входит / $0</td></tr>
+  <tr><td>Conversation intel</td><td>Fathom или Fireflies (free-тариф) на звонки</td><td>$0</td></tr>
+  <tr><td>Ресёрч/черновики</td><td>ChatGPT / Claude (у тебя уже есть)</td><td>уже платишь</td></tr>
+  <tr><td>CRM</td><td>HubSpot free или даже таблица на 50 лидов</td><td>$0</td></tr>
+</table>
+<div class="callout">Итог: <b>~$0–200/мес</b> закрывает весь стек на твоём масштабе. На объёме 5–50 лидов (лиды Dose) автономный SDR — это из пушки по воробьям, да ещё и с риском сжечь домен dosecoffee.es.</div>
+</div>
+
+<div class="card">
+<h3>6. Почему A-тир держится в эпоху AI</h3>
+<p>Логика листа: Sales — A-тир, высшая практическая ценность. Наивный вывод «AI всё автоматизирует → навык обесценится» — <b>неверен</b>, и вот почему. AI обесценил <b>рутину внутри</b> продаж, а не сам навык. Раньше 40% времени продавца уходило на не-продажу (по Salesforce, у Gen Z — до 65% рабочего дня в рутине). AI это высвобождает. Значит, дефицитным ресурсом остаётся ровно то, что AI не умеет: суждение, доверие, closing.</p>
+<p>Практический смысл для тебя: не «изучить 20 AI-тулзов», а <b>научиться суждению</b> (дискавери, квалификация, работа с возражениями — это был вторник) и <b>дать AI делать механику</b>. Тот, кто владеет только кнопками AI, но не умеет вести разговор — не продавец, а оператор рассылки, и его выхлоп ты уже видел: 20 000 писем → 2 ответа.</p>
+</div>
+
+<!-- ===== AI-УГОЛ ===== -->
+<h2 id="ai">AI-угол: как применить сегодня</h2>
+<div class="card">
+<p>5 применений AI именно к теме «стек продаж», под твои проекты:</p>
+<ol>
+  <li><b>Сигнальное обогащение вместо блайнд-списка.</b> Не «все коворкинги BCN», а «коворкинги, которые за 90 дней постили про рост / расширение / новую локацию» — это сигнал под Dose. AI ищет сигнал, ты пишешь под него.</li>
+  <li><b>Черновик → не финал.</b> Проси AI 3 варианта первого касания, потом сам режь до 4 строк и добавляй одну живую деталь. 98% продавцов правят AI-текст — правь и ты.</li>
+  <li><b>Разбор своих звонков.</b> Поставь Fathom/Fireflies на следующий Dose/Mariachi-звонок, вечером получи саммари возражений — это твой бесплатный коуч (в четверг разберём мастеров, пригодится).</li>
+  <li><b>Пре-колл ресёрч за 2 минуты.</b> Перед касанием high-ticket клиента Mariachi — AI-справка по компании/человеку, чтобы первое сообщение било в их контекст, а не в шаблон.</li>
+  <li><b>Скоринг замороженных лидов.</b> Прогони «ВСЕ ЛИДЫ FINAL» через простую AI-оценку «горячий/тёплый/холодный по признакам» — чтобы начать с 5 самых живых, а не с первого попавшегося.</li>
+</ol>
+
+<h3>Готовые промпты под проекты</h3>
+<p class="mut" style="font-size:13px">Вставляй в ChatGPT/Claude. Замени <code>[...]</code> на свои данные.</p>
+
+<p><b>Промпт 1 — обогащение и скоринг лида Dose:</b></p>
+<pre>Ты — SDR по B2B-продажам биоразлагаемых кофейных капсул (бренд Dose,
+рынок Испания, ЦА: коворкинги, кафе, офисы, HoReCa).
+Вот лид: [название, город, что известно].
+Сделай:
+1) 3 вероятных «боли» этого типа клиента про кофе/капсулы/эко.
+2) Оценку теплоты: горячий / тёплый / холодный + почему (1 строка).
+3) 1 зацепку под первое касание (сигнал, а не общие слова).
+Коротко, без воды.</pre>
+
+<p><b>Промпт 2 — первое касание high-ticket (Mariachi Art, ковры ручной работы):</b></p>
+<pre>Напиши первое сообщение потенциальному клиенту бренда ковров
+ручной работы high-ticket (Mariachi Art). Клиент: [дизайнер интерьера /
+галерея / частный коллекционер — выбери].
+Требования: 4 строки максимум, без «Надеюсь, у вас всё хорошо»,
+одна конкретная деталь про их контекст, мягкий следующий шаг
+(не «купите», а «покажу пример / 15 минут»). Дай 3 варианта тона:
+экспертный, тёплый, лаконичный.</pre>
+
+<p><b>Промпт 3 — решение по замороженному meclive (жив/морг):</b></p>
+<pre>Я 12 недель не трогал B2B-проект meclive.com (мониторинг Ближнего
+Востока, подписка). Задай мне 5 жёстких вопросов, ответив на которые
+я пойму: воскрешать или закрыть. Без утешений. После моих ответов
+дай вердикт «жив/морг» и первый шаг на 30 минут.</pre>
+</div>
+
+<!-- ===== МАТЕРИАЛЫ ===== -->
+<h2 id="mat">Материалы дня</h2>
+<div class="card">
+<p class="mut" style="font-size:13px">Все ссылки открыты и проверены сегодня (08.07.2026). Приоритет — свежее 2025–2026. Ссылки, уже данные в пн/вт этой недели, не повторяю.</p>
+<ol>
+  <li>
+    <a href="https://www.salesforge.ai/blog/ai-sdr-demos" target="_blank">Salesforge — «We Took 20 AI SDR Demos In The Last 6 Weeks»</a> <span class="src">· статья, ~12 мин</span><br>
+    Практик протестировал 20 демо AI-SDR подряд. Честный разбор, что переоценено и где реальный толк. Читать до любой покупки AI-SDR.
+  </li>
+  <li>
+    <a href="https://www.signalfire.com/blog/expert-picks-ai-sdr-tools" target="_blank">SignalFire — «We put AI SDR tools to the test»</a> <span class="src">· отчёт-практика, окт. 2025, ~10 мин</span><br>
+    Два GTM-эксперта из реальных внедрений: где AI-SDR даёт +25–30% конверсии, а где ломается (холодные звонки, deliverability, право). Лучший баланс «за/против» в подборке.
+  </li>
+  <li>
+    <a href="https://www.youtube.com/watch?v=UxBCtg8rmt0" target="_blank">🎥 Smartlead — «The AI SDR Is Overhyped — Here's What Actually Works» (Cold To Close, эп. 4)</a> <span class="src">· видео</span><br>
+    Разбор, почему автономный AI-SDR переоценён и какой гибридный воркфлоу реально бронирует встречи. Смотреть на 1.25×.
+  </li>
+  <li>
+    <a href="https://www.salesforce.com/news/stories/agentforce-for-revenue-announcement/" target="_blank">Salesforce — «Agentforce Cuts Sales Quoting Time by 75%»</a> <span class="src">· кейс с цифрами, ~6 мин</span><br>
+    Реальные проверяемые цифры внедрения агентов в квоутинг: −75% времени, −87% кликов на своей команде Salesforce. Пример слоя «CRM + агенты».
+  </li>
+  <li>
+    <a href="https://www.clay.com/pricing" target="_blank">Clay — тарифы (офиц.)</a> <span class="src">· страница цен</span><br>
+    Движок обогащения слоя данных (150+ источников, waterfall). В марте 2026 Clay переделал тарифы: Free / Launch $185 / Growth $495 <span class="pill y">проверь на месте</span>. Полезно понять, за что платят в слое №1.
+  </li>
+  <li>
+    <a href="https://blog.hubspot.com/sales/state-of-ai-sales" target="_blank">HubSpot — State of AI in Sales</a> <span class="src">· отчёт (данные 2024) · для динамики</span><br>
+    База для сравнения: 43% продавцов используют AI, 47% — генеративный AI для контента, 98% правят AI-текст. Беру как точку отсчёта — сравни с 87% adoption в Salesforce 2026, видно скорость роста.
+  </li>
+</ol>
+</div>
+
+<!-- ===== ДЕЙСТВИЯ ПО ПРОЕКТАМ ===== -->
+<h2 id="proj">Действия по проектам</h2>
+<div class="card">
+<p class="mut" style="font-size:13px">Статусы — по файлу сверки STUDY от 06.07 (проектные папки в этой сессии не примонтированы, поэтому даты активности беру оттуда; если примонтируешь папки — обновлю по факту). Действие дня привязано к теме «AI-стек продаж».</p>
+<table>
+  <tr><th>Проект</th><th>Статус (по дате)</th><th>Действие на сегодня (под AI-стек продаж)</th></tr>
+  <tr><td><b>Dose / DOSECF</b> (лиды)</td><td><span class="dot r"></span><span class="pill r">заморожен 15.04</span></td><td>Взять 5 лидов из «ВСЕ ЛИДЫ FINAL», прогнать промптом 1 (обогащение+скоринг), написать 5 касаний. <b>Это задание дня.</b></td></tr>
+  <tr><td><b>Mariachi.com</b></td><td><span class="dot g"></span><span class="pill g">активен ~01.07</span></td><td>Настроить слой «conversation intel»: поставить Fathom/Fireflies (free) на следующий звонок по коврам. 10 мин.</td></tr>
+  <tr><td><b>BestSpain</b></td><td><span class="dot g"></span><span class="pill g">горячий ~05.07</span></td><td>Это OSINT-проект — слой «данные» у тебя уже силён. Вопрос: он в фазе <b>продажи</b> или всё ещё стройки? Ответь себе одним словом.</td></tr>
+  <tr><td><b>grind-dose-app</b></td><td><span class="dot g"></span><span class="pill g">активен ~01.07</span></td><td>Стоп-сигнал: строишь продукт для Dose, но лиды Dose не отработаны 12 недель. Сегодня — лиды впереди приложения.</td></tr>
+  <tr><td><b>Humagotchi / MyKidAtelier</b></td><td><span class="dot g"></span><span class="pill g">активны ~02.07</span></td><td>Не трогаем сегодня. Новые стройки без продаж — фон, а не фокус недели Sales.</td></tr>
+  <tr><td><b>meclive (LIVE UAE)</b></td><td><span class="dot r"></span><span class="pill r">заморожен 15.04</span></td><td>Триггер ниже: жив/морг.</td></tr>
+</table>
+
+<h3>🎯 Фокус дня (ротация: день 3)</h3>
+<div class="good-callout">
+<b>Основной фокус — Dose, лиды (замороженный денежный актив).</b> План на 5 шагов:
+<ol>
+  <li>Открой файл «ВСЕ ЛИДЫ FINAL», возьми первые 5 живых строк.</li>
+  <li>Прогони каждую через <b>промпт 1</b> (теплота + зацепка).</li>
+  <li>Отсортируй: 2 «горячих» вперёд.</li>
+  <li>Напиши 5 первых касаний (4 строки, 1 живая деталь).</li>
+  <li>2 самых готовых — отправь <b>сегодня же</b>. Не «идеально», а отправлено.</li>
+</ol>
+<b>Второй фокус — Mariachi.com:</b> 10 минут на подключение AI-заметок к звонкам, чтобы со следующего звонка у тебя был бесплатный разбор возражений.
+</div>
+
+<div class="warn-callout">
+<b>❄️ Замороженное — meclive.com.</b> 12 недель тишины при 3 635 файлах и серьёзном брифе. Триггер-вопрос без смягчения: <b>meclive жив или морг?</b> Если жив — назови дату возврата и первый шаг на 30 мин. Если морг — в архив, чтобы не жрал фоновое внимание. Промпт 3 выше поможет решить за 10 минут.
+</div>
+
+<div class="callout">
+<b>❓ Неопознанная папка дня:</b> <code>GORITURI</code> — что это за проект и жив ли он? (дополню реестр по твоему ответу). Завтра спрошу про следующую.
+</div>
+</div>
+
+<!-- ===== ЗАДАНИЕ ДНЯ ===== -->
+<h2 id="task">Задание дня (25 минут)</h2>
+<div class="card">
+<p class="big">Обогати и напиши первое касание по 5 замороженным лидам Dose — руками AI.</p>
+<p>Цель — не теория, а сдвинуть мёртвый денежный груз и на живом материале потрогать слои «данные → outreach». Чек-лист:</p>
+<label class="chk"><input type="checkbox"> Открыл «ВСЕ ЛИДЫ FINAL» (DOSECF), выбрал 5 лидов</label>
+<label class="chk"><input type="checkbox"> Прогнал каждый через промпт 1 (теплота + зацепка)</label>
+<label class="chk"><input type="checkbox"> Написал 5 первых касаний: ≤4 строки, 1 живая деталь на каждое</label>
+<label class="chk"><input type="checkbox"> Отсортировал по теплоте, выделил топ-2</label>
+<label class="chk"><input type="checkbox"> Отправил минимум 2 касания сегодня (email / WhatsApp / DM)</label>
+<div class="good-callout" style="margin-top:12px"><b>Критерий «сделано»:</b> ≥2 сообщения реально ушли живым лидам Dose, ещё 3 лежат готовыми в черновике. Не «изучил инструменты» — <b>отправил</b>.</div>
+<p class="mut" style="font-size:13px">Если 5 лидов нет под рукой — возьми любые 5 контактов (коворкинги/кафе Барселоны из открытых карт) и сделай на них. Механика важнее источника.</p>
+</div>
+
+<!-- ===== МЫСЛЬ ДНЯ ===== -->
+<h2 id="idea">Мысль дня</h2>
+<div class="card" style="text-align:center">
+<p class="big" style="font-size:20px;line-height:1.5">AI удешевил механику продаж до нуля. Значит, вся твоя маржа теперь — в том, что AI не умеет: суждение, доверие, closing. Автоматизируй рутину, но не делегируй машине разговор, за который платят.</p>
+</div>
+
+<div class="foot">
+Выпуск сгенерирован 08.07.2026 · Неделя 1/19 (Sales, A-тир) · День 3/133 · тип «AI-стек 2026».<br>
+Все цифры — из проверенных источников (Salesforce, SignalFire, HubSpot, Instantly, Deloitte). Спорное помечено «неоднозначно», непроверяемое — «проверь на месте».
+</div>
+
+</div>
+</body>
+</html>

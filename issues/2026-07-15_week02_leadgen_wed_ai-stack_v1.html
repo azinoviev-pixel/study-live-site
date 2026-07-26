@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>День 10 · Lead Generation · AI-стек 2026</title>
+<style>
+  :root{
+    --bg:#0e1116; --card:#171c24; --card2:#1e242e; --ink:#e7ecf3; --mut:#9aa7b8;
+    --line:#2a323d; --acc:#5ac8fa; --acc2:#6fd08c; --warn:#ffb454; --bad:#ff6b6b; --gold:#ffd35a;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.62 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+  .wrap{max-width:820px;margin:0 auto;padding:26px 20px 80px}
+  h1{font-size:25px;line-height:1.25;margin:0 0 6px}
+  h2{font-size:20px;margin:34px 0 12px;padding-top:10px;border-top:1px solid var(--line)}
+  h3{font-size:17px;margin:22px 0 8px;color:#fff}
+  h4{font-size:15px;margin:16px 0 6px;color:var(--acc)}
+  p{margin:10px 0}
+  a{color:var(--acc);text-decoration:none}
+  a:hover{text-decoration:underline}
+  .head{background:linear-gradient(135deg,#182233,#12161d);border:1px solid var(--line);border-radius:14px;padding:18px 20px;margin-bottom:18px}
+  .badges{display:flex;flex-wrap:wrap;gap:7px;margin:10px 0 4px}
+  .b{font-size:12.5px;padding:3px 10px;border-radius:20px;background:var(--card2);border:1px solid var(--line);color:var(--mut)}
+  .b.a{background:rgba(111,208,140,.16);color:var(--acc2);border-color:transparent}
+  .b.d{background:rgba(90,200,250,.16);color:var(--acc);border-color:transparent}
+  .prog{height:8px;background:var(--card2);border-radius:6px;overflow:hidden;margin-top:12px}
+  .prog>i{display:block;height:100%;width:7.52%;background:linear-gradient(90deg,var(--acc),var(--acc2))}
+  .pmeta{font-size:12px;color:var(--mut);margin-top:5px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:14px 0}
+  .card.tl{border-left:3px solid var(--acc)}
+  .card.warn{border-left:3px solid var(--warn)}
+  .card.bad{border-left:3px solid var(--bad)}
+  .card.good{border-left:3px solid var(--acc2)}
+  .toc{background:var(--card2);border:1px solid var(--line);border-radius:12px;padding:14px 18px;margin:14px 0;font-size:14.5px}
+  .toc a{display:inline-block;margin:3px 14px 3px 0;color:var(--mut)}
+  .toc a:hover{color:var(--acc)}
+  ul,ol{margin:8px 0;padding-left:22px}
+  li{margin:5px 0}
+  table{width:100%;border-collapse:collapse;margin:12px 0;font-size:14px}
+  th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+  th{color:var(--acc);font-weight:600;font-size:12.5px;text-transform:uppercase;letter-spacing:.4px}
+  tr:nth-child(even) td{background:var(--card2)}
+  pre{background:#0a0d12;border:1px solid var(--line);border-radius:10px;padding:13px 14px;overflow-x:auto;font:13px/1.5 "SF Mono",Menlo,Consolas,monospace;color:#cfe4ff;white-space:pre-wrap}
+  code{background:var(--card2);padding:1px 6px;border-radius:5px;font:13px/1.4 "SF Mono",Menlo,monospace;color:var(--gold)}
+  .tag{display:inline-block;font-size:11px;padding:1px 7px;border-radius:5px;margin-left:6px;vertical-align:middle}
+  .t-ok{background:rgba(111,208,140,.18);color:var(--acc2)}
+  .t-fz{background:rgba(255,107,107,.16);color:var(--bad)}
+  .t-vend{background:rgba(255,180,84,.16);color:var(--warn)}
+  .chk{list-style:none;padding-left:4px}
+  .chk li{margin:8px 0;padding-left:4px}
+  .chk input{margin-right:9px;transform:scale(1.15)}
+  .mat{border-left:3px solid var(--acc);padding:4px 0 4px 14px;margin:14px 0}
+  .mat .m-meta{font-size:12.5px;color:var(--mut)}
+  .q{color:var(--gold)}
+  details{background:var(--card2);border:1px solid var(--line);border-radius:9px;padding:8px 14px;margin:8px 0}
+  summary{cursor:pointer;color:var(--acc);font-weight:600}
+  .foot{margin-top:30px;padding-top:14px;border-top:1px solid var(--line);color:var(--mut);font-size:12.5px}
+  .ki{color:var(--gold);font-weight:600}
+  .no{color:var(--bad);font-weight:600}
+  .yes{color:var(--acc2);font-weight:600}
+  blockquote{margin:12px 0;padding:10px 16px;border-left:3px solid var(--gold);background:var(--card2);border-radius:0 8px 8px 0;color:#f0ead8}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<div class="head">
+  <h1>AI-стек лидогенерации 2026: конвейер вместо ручного поиска</h1>
+  <div class="badges">
+    <span class="b">15.07.2026 · Среда</span>
+    <span class="b a">Неделя 2/19 · круг 1</span>
+    <span class="b a">Lead Generation · A-тир</span>
+    <span class="b d">Тип урока: AI-стек</span>
+  </div>
+  <div class="prog"><i></i></div>
+  <div class="pmeta">День 10 из 133 · 7,5% программы пройдено</div>
+</div>
+
+<div class="toc">
+  <b>На странице:</b><br>
+  <a href="#tldr">TL;DR</a>
+  <a href="#plan">План дня</a>
+  <a href="#lesson">Урок: 5 слоёв стека</a>
+  <a href="#ai">AI-угол + промпты</a>
+  <a href="#mat">Материалы дня</a>
+  <a href="#proj">Действия по проектам</a>
+  <a href="#task">Задание дня</a>
+  <a href="#think">Мысль дня</a>
+</div>
+
+<h2 id="tldr">TL;DR — 7 пунктов</h2>
+<div class="card tl">
+<ol>
+  <li><b>Лидоген в 2026 — это конвейер данных, а не «поиск лидов».</b> AI не заменил лидоген, он сжал 5 ручных этапов (сорсинг → обогащение → сигналы → персонализация → доставка) в один автоматизированный поток.</li>
+  <li><b>5 слоёв стека:</b> (1) база контактов/сорсинг, (2) waterfall-обогащение, (3) intent-сигналы/деанонимизация, (4) AI-персонализация, (5) инфраструктура доставляемости. Слабое звено убивает весь конвейер.</li>
+  <li><b>Waterfall-обогащение</b> (Clay и аналоги) даёт ~80% попаданий по email против 40–50% у одного источника — но это индустрийная оценка вендоров, не независимый бенчмарк.</li>
+  <li><b>Деанонимизация трафика по человеку (RB2B) работает только для США.</b> Подтверждено на их сайте: person-level — US-only из-за GDPR. Для трафика Dose/El Lavash/Mariachi доступен только company-level (какая компания зашла, не кто именно).</li>
+  <li><b>Доставляемость стала инфраструктурой.</b> С 5 мая 2025 Google, Yahoo и Microsoft требуют от массовых отправителей SPF+DKIM+DMARC, one-click unsubscribe, спам-жалобы <span class="ki">&lt;0,3%</span> и баунсы <span class="ki">&lt;2%</span>. Нарушил — письма в спам или отклонены.</li>
+  <li><span class="no">Юридический капкан для Испании:</span> холодный B2B-email в Испании (и Германии, Италии) требует opt-in-согласия — в отличие от США/Франции. Чистый cold email по испанским компаниям — серая зона. Не юридический совет, но флаг красный.</li>
+  <li><b>Где человек незаменим:</b> гипотеза ICP, качество входного списка, оффер и обработка ответа. AI масштабирует конвейер — но мусор на входе даёт мусор в масштабе.</li>
+</ol>
+</div>
+
+<h2 id="plan">План дня (60–85 мин)</h2>
+<table>
+  <tr><th>Этап</th><th>Время</th><th>Действие</th><th>Результат</th></tr>
+  <tr><td>Теория</td><td>20 мин</td><td>Прочитать урок, разметить 5 слоёв стека под свои проекты</td><td>Понятно, где у тебя дыры в конвейере</td></tr>
+  <tr><td>Разбор</td><td>10 мин</td><td>Посмотреть тир-лист 11 инструментов (видео Charlie Barber)</td><td>Карта рынка тулзов, а не хайп</td></tr>
+  <tr><td>Проверка</td><td>15 мин</td><td>Прогнать домен Dose через SPF/DKIM/DMARC-чекер (задание дня)</td><td>Знаешь, готова ли инфраструктура к рассылке</td></tr>
+  <tr><td>AI</td><td>15 мин</td><td>Собрать 1 промпт-воркфлоу под «ВСЕ ЛИДЫ FINAL» Dose</td><td>Черновик обогащения замороженных лидов</td></tr>
+  <tr><td>Решение</td><td>10 мин</td><td>Ответить на триггеры по проектам и вопрос про папку</td><td>Реестр обновлён, замороженное сдвинуто</td></tr>
+</table>
+
+<h2 id="lesson">Урок дня: пять слоёв AI-стека лидогенерации</h2>
+
+<p>Вчера мы разобрали фреймворки — Dream 100, fit×intent-скоринг, PAS-цепочки. Сегодня вопрос другой: <b>чем это собирается технически в 2026 году и что из этого реально делает машина.</b> Забудь про «волшебный AI-инструмент, который приведёт клиентов». Такого нет. Есть конвейер из пяти слоёв, и AI работает внутри каждого — но по-разному. Где-то он заменяет человека почти полностью, где-то только ускоряет, а где-то бесполезен и даже вреден.</p>
+
+<p>Ключевая ошибка новичка: купить один модный инструмент (обычно Clay, потому что про него все говорят) и ждать лидов. Clay — это <b>оркестратор данных</b>, а не источник клиентов. Он бесполезен без гипотезы ICP на входе и без инфраструктуры доставки на выходе. Поэтому смотрим на стек целиком.</p>
+
+<h3>Слой 1. Сорсинг: где берём сырые контакты</h3>
+<p>Это фундамент. Два подхода: <b>готовая база</b> (Apollo, ZoomInfo, Instantly Lead Finder — миллионы контактов, фильтруешь по критериям ICP) и <b>скрейпинг под задачу</b> (собрать список из конкретного источника: участники конференции, каталог, LinkedIn-поиск, отзывы на G2/Trustpilot). Apollo держит собственную базу порядка 275+ млн контактов и совмещает сорсинг с рассылкой в одном окне — удобно для старта. Clay же тянет данные из 90+ провайдеров, включая тот же Apollo, и даёт логику поверх них.</p>
+<p><b>Что делает AI:</b> AI-скрейпинг-агенты (Firecrawl, Claygent, Browse AI) заменили ручной парсинг — задаёшь на естественном языке «собери с этой страницы имя, должность, компанию», агент возвращает структурированную таблицу. Раньше это была работа фрилансера на день, теперь — минуты. <b>Где человек незаменим:</b> сформулировать, <i>какой именно</i> список нужен. Плохой ICP × идеальный скрейпинг = быстрый качественный сбор бесполезных контактов.</p>
+
+<h3>Слой 2. Waterfall-обогащение: превращаем контакт в досье</h3>
+<p>У тебя есть имя и компания — но нет рабочего email, телефона, размера компании, стека технологий. Обогащение достаёт недостающее. <b>Waterfall</b> («водопад») — метод, на котором построил славу Clay: вместо одного провайдера система последовательно опрашивает источники, пока не найдёт данные. Не нашёл email у Hunter — идёт к Prospeo, потом к People Data Labs, и так далее.</p>
+<p>Эффект в цифрах: waterfall даёт <span class="ki">~80%+</span> попаданий по email против <span class="ki">40–50%</span> у единственного источника <span class="tag t-vend">оценка вендоров, не независимый бенчмарк</span>. Телефоны — слабее, ~40–60% даже у Clay: холодные звонки на автопилоте так просто не собрать. Цена: у Clay кредитная модель — базовый email ~2–3 кредита, полный профиль 15–25 кредитов; доступ к CRM-интеграциям, по данным конкурента databar.ai, требует плана Scale ~$800/мес <span class="tag t-vend">данные конкурента Clay, проверять на clay.com</span>. Кривая обучения Clay — 4–6 недель, это не «поставил и работает».</p>
+<p><b>Что делает AI:</b> <code>Claygent</code> и аналоги — AI-агент, который идёт на сайт компании, читает его и вытаскивает то, чего нет в базах (например, «используют ли они подписную модель», «есть ли вакансия маркетолога»). Это research, который раньше делал человек глазами. <b>Где человек незаменим:</b> решить, <i>какие</i> сигналы важны для твоего оффера.</p>
+
+<h3>Слой 3. Intent-сигналы и деанонимизация: кто уже «тёплый»</h3>
+<p>Самый недооценённый слой. Вместо холодного списка — люди, которые <b>уже проявили интерес</b>: зашли на твой сайт, сменили работу, компания подняла раунд, открыли вакансию. Инструменты деанонимизации (RB2B, Warmly) ставят пиксель на сайт и показывают, кто заходил — вплоть до имени и LinkedIn.</p>
+<div class="card bad">
+<b>Жёсткий факт для твоих проектов.</b> RB2B прямо на сайте пишет: <i>«Person-Level Identity — US-only технология с US-only базой… для зарубежных лиц не работает. Почему? GDPR и CCPA»</i>. То есть по трафику <b>Dose (Испания), El Lavash, Mariachi</b> ты получишь только <b>company-level</b> (какая компания заходила, через партнёрство с Demandbase) — но не конкретного человека. Заявленные 70–80% «резолюции» и 100 000+ сайтов — маркетинг вендора для US-рынка. Для испанского e-commerce деанонимизация по человеку <span class="no">выключена законом</span>, и это правильно.</div>
+<p><b>Что делает AI:</b> скоринг сигналов и приоритизация — какой из «тёплых» визитов достоин звонка сегодня. <b>Где человек незаменим:</b> реакция. Сигнал без быстрого человеческого касания (в идеале — минуты) протухает.</p>
+
+<h3>Слой 4. AI-персонализация в масштабе</h3>
+<p>Раньше выбор был: либо шаблон на 1000 адресов (быстро, но конверсия мёртвая), либо ручная персонализация на 20 (дорого). AI снял этот компромисс: генерирует релевантную первую строку под каждого лида на основе обогащённых данных из слоёв 2–3. Clay, Instantly Copilot, Smartlead — все встроили это.</p>
+<p><b>Ловушка:</b> AI-персонализация масштабирует и <i>плохие</i> данные тоже. Если обогащение притащило мусор, ты вежливо и персонально напишешь чепуху 1000 людям. <b>Где человек незаменим:</b> оффер и угол захода. AI напишет «Заметил, что вы используете Shopify» — но <i>почему</i> это повод для разговора, придумываешь ты.</p>
+
+<h3>Слой 5. Инфраструктура доставляемости: без неё всё выше — ноль</h3>
+<p>Самый скучный и самый решающий слой. Можно собрать идеальный список, обогатить и персонализировать — и уйти в спам, где письмо не увидит никто. В 2026 это уже не «настройка», а инфраструктура.</p>
+<div class="card warn">
+<b>Правила массовых отправителей (в силе с 5 мая 2025).</b> Google, Yahoo и Microsoft требуют от отправителей объёма (≈5000+ писем/сутки на личные ящики):
+<ul>
+  <li>Аутентификация <b>SPF + DKIM + DMARC</b> (с выравниванием домена) + one-click unsubscribe (RFC 8058).</li>
+  <li>Спам-жалобы <span class="ki">&lt;0,3%</span> (лучшие держат ≤0,1%), баунсы <span class="ki">&lt;2%</span>.</li>
+  <li>Прогрев (warmup) нового домена <b>2–4 недели</b>: старт 10–20 писем/день, рост до 40–50.</li>
+  <li>Цель inbox placement <span class="ki">≥80%</span> на seed-тестах.</li>
+</ul>
+<span class="tag t-ok">проверено: Instantly, обновление янв 2026</span>
+</div>
+<p><b>Что делает AI:</b> платформы (Instantly, Smartlead) автоматизируют прогрев, тесты размещения, мониторинг блэклистов и авто-паузу ящиков при превышении порогов. <b>Где человек незаменим:</b> решение о репутации домена — не жечь основной домен компании, использовать отдельные домены под аутрич.</p>
+
+<h3>Сборка: как слои складываются в конвейер</h3>
+<p>Рабочий поток 2026 выглядит так: <b>ICP-гипотеза (человек)</b> → сорсинг списка (Apollo/скрейпинг) → waterfall-обогащение (Clay) → наложение intent-сигналов (визиты/смена работы) → AI-персонализация первой строки → отправка через прогретую инфраструктуру (Instantly/Smartlead) → <b>обработка ответов (человек)</b>. AI держит середину, человек держит края. Тот, кто автоматизирует края, генерирует красивый спам; тот, кто игнорирует инфраструктуру, не долетает вообще.</p>
+
+<blockquote>Почему A-тир держится и здесь: лидоген — единственный навык, где ты контролируешь <i>вход</i> в деньги. AI не понизил его ценность, а поднял планку — выиграл не тот, у кого есть Clay, а тот, кто понимает весь конвейер и его юридические границы.</blockquote>
+
+<h2 id="ai">AI-угол: как применить именно сегодня</h2>
+<div class="card good">
+<ol>
+  <li><b>Обогащение без Clay-подписки.</b> Пока не готов платить за Clay/Apollo — используй AI-скрейпинг (Firecrawl, который стоит у тебя в проектах, или Claygent-триал), чтобы собрать и обогатить 20–50 лидов вручную-в-полуавтомате. Для теста гипотезы этого достаточно, кредиты жечь рано.</li>
+  <li><b>Company-level вместо person-level для Испании.</b> Раз RB2B по человеку не работает на испанский трафик — настрой company-level ID (какая компания зашла на dosecoffee.es) + ручное обогащение ЛПР через LinkedIn. Дешевле и легально.</li>
+  <li><b>AI-скоринг замороженных лидов.</b> «ВСЕ ЛИДЫ FINAL» лежат с 15.04. Прогони их через AI-скоринг fit×intent (вчерашний фреймворк) — пусть модель разложит на A/B/C и напишет первую строку под каждого A-лида.</li>
+  <li><b>Проверка доставляемости перед рассылкой.</b> Прежде чем писать хоть одному лиду — AI-аудит DNS-записей домена (промпт ниже). Нет DMARC — половина писем не долетит, и весь труд насмарку.</li>
+  <li><b>Дедупликация и очистка.</b> AI за минуты чистит список от дублей, ролевых адресов (info@, sales@) и явных опечаток — это напрямую снижает баунс-рейт под порог 2%.</li>
+</ol>
+</div>
+
+<h4>Промпт 1 — AI-скоринг замороженных лидов Dose</h4>
+<pre>Ты — RevOps-аналитик. Вот список B2B-лидов Dose Coffee (капсулы,
+биоразлагаемые, Испания, ICP: спешелти-кофейни, коворкинги, HoReCa Барселоны/Валенсии).
+Для каждого лида из таблицы [вставь CSV: компания, тип, город, кол-во точек, контакт]:
+1. Оцени FIT 0–5 (насколько совпадает с ICP выше).
+2. Оцени INTENT 0–5 по доступным сигналам (сайт, соцсети, найм, новости).
+3. Дай приоритет A/B/C = fit×intent.
+4. Для каждого A-лида — 1 персональная первая строка письма (RU или ES),
+   без общих фраз, с конкретной деталью о компании.
+Выведи таблицей, отсортируй по приоритету. Отметь, где данных не хватает.</pre>
+
+<h4>Промпт 2 — аудит инфраструктуры доставляемости</h4>
+<pre>Проверь готовность домена [dosecoffee.es] к холодной email-рассылке.
+Объясни простыми словами, что такое SPF, DKIM, DMARC и зачем каждая запись.
+Дай: (1) чеклист, что должно быть настроено к правилам Google/Yahoo/Microsoft
+2026 (жалобы <0,3%, баунсы <2%); (2) пошаговый 14-дневный план прогрева
+нового домена под аутрич (НЕ основного домена магазина); (3) 3 главные ошибки,
+из-за которых письма падают в спам. Отдельно: юридический флаг по cold email
+B2B в Испании — что проверить у юриста перед рассылкой.</pre>
+
+<h2 id="mat">Материалы дня</h2>
+<p class="pmeta">Все ссылки открыты и проверены сегодня. Не повторяют материалы понедельника и вторника этой недели.</p>
+
+<div class="mat">
+<b><a href="https://instantly.ai/blog/how-to-achieve-90-cold-email-deliverability-in-2025/" target="_blank">Instantly — How to Achieve 90%+ Cold Email Deliverability in 2026</a></b> <span class="tag t-ok">проверено</span>
+<div class="m-meta">Статья · ~6 мин · обновлена 19.01.2026. Первоисточник цифр про правила Google/Yahoo/Microsoft (5 мая 2025), пороги 0,3%/2%, 14-дневный план прогрева. Это слой 5 стека целиком.</div>
+</div>
+
+<div class="mat">
+<b><a href="https://databar.ai/blog/article/clay-lead-enrichment-complete-2025-guide-top-alternatives" target="_blank">Databar — Clay Lead Enrichment 2026: How It Works</a></b> <span class="tag t-vend">источник — конкурент Clay</span>
+<div class="m-meta">Статья · ~8 мин. Лучшее объяснение waterfall-обогащения и цифр 80% vs 40–50%. Помни: databar продаёт себя как альтернативу, цены Clay проверяй на clay.com.</div>
+</div>
+
+<div class="mat">
+<b><a href="https://www.rb2b.com/" target="_blank">RB2B — деанонимизация посетителей сайта (+ FAQ по GDPR)</a></b> <span class="tag t-ok">проверено</span>
+<div class="m-meta">Сайт инструмента · 5 мин. Читай блок FAQ «Does RB2B work outside the USA?» — прямое подтверждение, что person-level только для США. Слой 3 и его границы для твоих проектов.</div>
+</div>
+
+<div class="mat">
+<b><a href="https://overloop.com/blog/cold-email-illegal" target="_blank">Overloop — Is Cold Email Illegal? Legal Guide 2026</a></b> <span class="tag t-ok">проверено</span>
+<div class="m-meta">Статья · ~12 мин. Разбор 14 юрисдикций. Читай про Испанию (opt-in для B2B), EU legitimate interest и штраф Orange 50M€ (Франция, 2024). Не юридический совет, но карта рисков.</div>
+</div>
+
+<div class="mat">
+<b><a href="https://www.youtube.com/watch?v=IU-1uYXW7SQ" target="_blank">Charlie Barber — I Ranked 11 Lead Gen Platforms (Honest Tier List 2026)</a></b> <span class="tag t-ok">проверено · видео</span>
+<div class="m-meta">YouTube · тир-лист Apollo, Clay, Instantly, ZoomInfo, Lusha и др. Взгляд практика на рынок тулзов, а не реклама одного вендора.</div>
+</div>
+
+<div class="mat">
+<b><a href="https://www.youtube.com/watch?v=dTLQCIO7Tf0" target="_blank">Smartlead — If I Started Cold Email in 2026, I'd Do This…</a></b> <span class="tag t-ok">проверено · видео</span>
+<div class="m-meta">YouTube · пошаговая сборка инфраструктуры холодной рассылки с нуля в 2026. Практика по слою 5: домены, прогрев, доставляемость.</div>
+</div>
+
+<h2 id="proj">Действия по проектам</h2>
+<p class="pmeta">Статусы — по последним выпускам STUDY и реестру проектов (проектные папки сегодня не примонтированы; при рассинхроне обнови реестр). Действие каждого дня привязано к навыку недели — лидогену — и к сегодняшнему слою (AI-стек).</p>
+
+<table>
+  <tr><th>Проект</th><th>Статус (на 15.07)</th><th>Действие на сегодня (AI-стек лидогена)</th></tr>
+  <tr><td><b>Dose Coffee</b> 🎯</td><td><span class="yes">Актив</span>, но лиды «ВСЕ ЛИДЫ FINAL» заморожены с 15.04</td><td>Прогнать 10 замороженных лидов через AI-скоринг (Промпт 1) + проверить домен на SPF/DKIM/DMARC (задание)</td></tr>
+  <tr><td><b>BestSpain</b> 🎯</td><td><span class="yes">Актив</span> (самый активный, 50/50)</td><td>OSINT недвижимости = чистый лидоген. Определить слой 1: где сырьё (реестры/порталы) и чем скрейпить (Firecrawl)</td></tr>
+  <tr><td><b>Mariachi Art</b></td><td><span class="yes">Актив</span> (сайт mariachiart.com)</td><td>High-ticket → company-level ID на сайте вместо person-level. Список 20 дизайнеров/архитекторов через LinkedIn-обогащение</td></tr>
+  <tr><td><b>El Lavash</b></td><td><span class="yes">Актив</span> (Shopify)</td><td>Local B2B: скрейпинг кафе/ресторанов района + дедуп списка перед любой рассылкой</td></tr>
+  <tr><td><b>MyKidAtelier</b></td><td><span class="yes">Research активен</span></td><td>Определить ICP до инструментов — иначе весь стек соберёт мусор в масштабе</td></tr>
+  <tr><td><b>Humagotchi</b></td><td><span class="yes">Актив</span> (Next.js)</td><td>Поставить пиксель company-level ID на лендинг — собирать, кто заходит, пока трафик есть</td></tr>
+  <tr><td><b>meclive</b></td><td><span class="no">Заморожен</span> (LIVE UAE, с 15.04)</td><td>См. триггер ниже</td></tr>
+</table>
+
+<div class="card">
+<h4>🎯 Фокус дня (ротация, день 10): Dose Coffee + BestSpain</h4>
+<p><b>Dose — деньги на столе.</b> Лиды собраны и лежат мёртвым грузом 3 месяца. Это не «новый проект», это готовый актив без действия. План:</p>
+<ol>
+  <li>Открыть «ВСЕ ЛИДЫ FINAL», взять первые 10 строк.</li>
+  <li>Прогнать через Промпт 1 (AI-скоринг fit×intent + первая строка).</li>
+  <li>Проверить домен dosecoffee.es на готовность к рассылке (задание дня).</li>
+  <li>Отметить юридический флаг: cold email B2B в Испании требует проверки — рассмотреть LinkedIn/звонок как первый канал вместо email.</li>
+  <li>Результат: 3–5 A-лидов с готовой первой строкой и понятным легальным каналом касания.</li>
+</ol>
+<p><b>BestSpain — лидоген в чистом виде.</b> OSINT по недвижимости — это и есть сорсинг+обогащение. Сегодня только слой 1: зафиксировать 2–3 источника сырых данных (публичные реестры, порталы, аукционы) и инструмент скрейпинга. 15 минут, без ухода в новый большой цикл.</p>
+</div>
+
+<div class="card warn">
+<h4>🧊 Замороженное — триггер «жив / морг»</h4>
+<p><b>meclive (LIVE UAE)</b> заморожен с 15.04, почти 3 месяца. Вопрос ребром: <span class="q">жив или морг?</span> Если жив — какой <b>один</b> первый шаг на этой неделе (хотя бы: собрать 10 B2B-контактов подписчиков-аналитиков по Ближнему Востоку через тот же стек)? Если морг — честно закрой и не держи в голове как «висящий». Крутиться по кругу 2 года — это в том числе про незакрытые заморозки.</p>
+</div>
+
+<div class="card">
+<h4>❓ Вопрос про неопознанную папку (1 в день)</h4>
+<p>Сегодня: <b>PROBPOOL</b>. Что это — проект, эксперимент или архив? Если связано с лидогеном/данными — впишем в стек. Если мусор — удаляем из головы. Одна строка ответа обновит реестр.</p>
+</div>
+
+<h2 id="task">Задание дня (15–25 мин)</h2>
+<div class="card good">
+<p><b>Цель:</b> проверить, готова ли инфраструктура Dose к рассылке, и сдвинуть замороженный денежный актив (лиды) хоть на шаг.</p>
+<ul class="chk">
+  <li><input type="checkbox"> Открыть бесплатный чекер (mxtoolbox.com/SuperTool или dmarcian.com) и проверить домен <code>dosecoffee.es</code> на три записи: <b>SPF, DKIM, DMARC</b>.</li>
+  <li><input type="checkbox"> Записать, какие из трёх есть, а каких нет (скорее всего DMARC отсутствует — типичная дыра).</li>
+  <li><input type="checkbox"> Взять 10 лидов из «ВСЕ ЛИДЫ FINAL», вставить в Промпт 1, получить скоринг A/B/C.</li>
+  <li><input type="checkbox"> Для 3 лидов с приоритетом A — сохранить готовую первую строку.</li>
+  <li><input type="checkbox"> Отметить для себя: email или LinkedIn/звонок будет первым каналом (с учётом испанского юридического флага).</li>
+</ul>
+<p><b>Критерий «сделано»:</b> ты знаешь статус DNS-записей домена Dose <i>и</i> у тебя есть 3 A-лида с персональной первой строкой и выбранным каналом. Это 20 минут против 3 месяцев простоя.</p>
+</div>
+
+<h2 id="think">Мысль дня</h2>
+<blockquote>Инструмент лидогена не приводит клиентов — приводит конвейер. Купить Clay и ждать лидов — то же, что купить сковороду и ждать ужин. Собери все пять слоёв или не трогай ни одного.</blockquote>
+
+<div class="foot">
+Выпуск 10/133 · Неделя 2 · Lead Generation · AI-стек · сгенерировано ruthless-наставником STUDY 15.07.2026.<br>
+Проверяемость: цифры доставляемости — Instantly (обновл. 01.2026); waterfall 80/40–50% — оценка вендоров, не независимый бенчмарк; RB2B US-only и цены — первоисточник rb2b.com; легальность — overloop, не юридический совет. Спорные места помечены тегами в тексте.
+</div>
+
+</div>
+</body>
+</html>
